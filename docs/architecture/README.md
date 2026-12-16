@@ -59,8 +59,9 @@ support, policies, releases and the consumer download.
 Read the [consumer build 306 overview](release-1.0.0-306.md) with the
 [generated version facts](source-versions.generated.md) and
 [verification scope](../current-baseline.md#build-306-verification).
-The [provider runbook](../runbooks/provider-onboarding.md) applies these
-ideas to support questions.
+Use the [provider setup runbook](../runbooks/provider-onboarding.md) for
+applications and the [customer and provider runbook](../runbooks/customer-and-provider-workflows.md)
+for trips, money, safety, fleet access and community alerts.
 
 ### 1. Ownership before access
 

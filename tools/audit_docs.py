@@ -77,6 +77,7 @@ REQUIRED_PATHS = (
     "docs/architecture/authoritative-foreign-exchange.md",
     "docs/architecture/release-1.0.0-306.md",
     "docs/runbooks/provider-onboarding.md",
+    "docs/runbooks/customer-and-provider-workflows.md",
     "docs/architecture/tenancy-and-country-cells.md",
     "docs/architecture/entity-identification.md",
     "docs/architecture/geospatial.md",

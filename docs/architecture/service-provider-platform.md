@@ -190,8 +190,8 @@ provider-mode and country-policy checks. Avoid copying a historical passing
 count to a newer build or treating a schema fingerprint as commercial
 activation.
 
-For public users, the [Transportation Provider manual](https://kilodrive.com/manuals/KiloDrive-Transportation-Provider-Operations-Manual.pdf),
-[Rental Entity manual](https://kilodrive.com/manuals/KiloDrive-Vehicle-Rental-Entity-Operations-Manual.pdf),
+For public users, the [Transportation Provider manual](https://kilodrive.com/manuals/transportation-provider),
+[rental team guide](https://kilodrive.com/manuals/transportation-provider#rental-unified-rental-team),
 [KiloDrive website](https://kilodrive.com/),
 [release page](https://kilodrive.com/changelog),
 [privacy policy](https://kilodrive.com/privacy) and

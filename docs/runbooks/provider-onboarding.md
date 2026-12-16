@@ -26,6 +26,9 @@ verification codes, receipts and payment information out of support chat.
 
 ## Driver application and corrections
 
+[Fast driver setup](https://kilodrive.com/manuals/transportation-provider#express-306) ·
+[Replace one document](https://kilodrive.com/manuals/transportation-provider#correction-306)
+
 Use [the Fast Track checklist](../architecture/release-1.0.0-306.md#start-a-driver-application-with-one-photo)
 to locate the next item. A reviewer should compare only the authorized
 application and evidence for this driver. Record the decision against the
@@ -46,6 +49,9 @@ Recheck vehicle, insurance, assignment and service readiness independently.
 
 ## Courier setup without duplicate work
 
+[Courier setup and duties](https://kilodrive.com/manuals/transportation-provider#provider-courier) ·
+[Job and handoff recovery](customer-and-provider-workflows.md#courier-jobs-and-handoffs)
+
 Open courier readiness even if the account also drives passengers. The
 next step depends on required checks. Outstanding consent or agreement
 takes priority. Rejected or expired evidence comes before missing items.
@@ -58,6 +64,9 @@ available to the responsible team. Use the [chain of custody runbook](courier-ch
 for an interrupted or disputed handoff. Keep new-work eligibility separate.
 
 ## Rental vehicle saved but missing from search
+
+[Listing checklist](https://kilodrive.com/manuals/transportation-provider#listing-306) ·
+[Team and renter checks](customer-and-provider-workflows.md#team-access-and-rentals)
 
 1. Verify that the owner or team member can manage the intended fleet. With
    multiple organizations, select the correct one explicitly. A branch

@@ -9,6 +9,7 @@ what gets saved and how to help someone resume interrupted work.
 
 [Read the changes](docs/architecture/release-1.0.0-306.md) ·
 [Help a provider finish setup](docs/runbooks/provider-onboarding.md) ·
+[Resolve a customer or provider issue](docs/runbooks/customer-and-provider-workflows.md) ·
 [Check the evidence](docs/current-baseline.md#build-306-verification)
 
 | Where someone stops | Where to start |
@@ -18,7 +19,11 @@ what gets saved and how to help someone resume interrupted work.
 | A courier sees setup again | [Identify the next required courier check](docs/runbooks/provider-onboarding.md#courier-setup-without-duplicate-work) |
 | A rental owner wants to list a vehicle during business review | [Prepare privately and verify renter visibility](docs/runbooks/provider-onboarding.md#rental-vehicle-saved-but-missing-from-search) |
 | A customer wants to change a pickup, repeat a trip or compare rentals | [Review the route, dates and payment](docs/architecture/release-1.0.0-306.md#choose-a-trip-delivery-or-rental) |
-| A provider is approved but has no offers | [Check availability and dispatch](docs/runbooks/dispatching.md) |
+| A request has no offers | [Check the rider search and driver workspace](docs/runbooks/customer-and-provider-workflows.md#ride-requests-and-matching) |
+| The pickup changed or a trip link went to the wrong person | [Confirm the meeting point or stop sharing](docs/runbooks/customer-and-provider-workflows.md#pickup-and-trip-safety) |
+| A wallet credit, fare split or referral is missing | [Match the balance to the original action](docs/runbooks/customer-and-provider-workflows.md#payments-and-rewards) |
+| A team member cannot access the fleet | [Verify their invitation and permissions](docs/runbooks/customer-and-provider-workflows.md#team-access-and-rentals) |
+| An event reminder did not arrive | [Check saved items, reminders and delivery](docs/runbooks/customer-and-provider-workflows.md#community-and-alerts) |
 
 > **Publication boundary:** credentials, signing keys, tokens, cloud account
 > identifiers, private addresses, production connection strings, customer data

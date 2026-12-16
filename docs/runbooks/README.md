@@ -36,6 +36,7 @@ correlation reference identifies one occurrence. Keep the reference private.
 | Runbook | Use it when | Recovery goal |
 | --- | --- | --- |
 | [Active navigation and pickup recovery](active-navigation.md) | Driver guidance, speed/ETA, route audio or pickup recovery fails | Restore current-trip guidance without changing lifecycle, privacy or financial authority |
+| [Customer and provider workflows](customer-and-provider-workflows.md) | A search, handoff, payment, reward, invitation or alert is unclear | Check the original result and verify the next action with the right person |
 | [Provider onboarding and first work](provider-onboarding.md) | An application, correction, reminder or rental listing appears stuck | Resume the existing record and verify service readiness and visibility |
 | [API deployment](api-deployment.md) | An approved API build is being released or rolled back | Prove the intended binary and compatible schema are serving traffic |
 | [Portal and website release](portal-website-release.md) | A browser application is being released | Preserve security headers, localization, API contracts, and rollback |

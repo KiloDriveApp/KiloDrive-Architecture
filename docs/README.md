@@ -26,9 +26,11 @@ source snapshot and the distinction between implementation and certification.
 The [documentation correction record](quality/documentation-audit-2026-10-03.md)
 also records omissions, fixes and the remaining review queue.
 
-The [consumer build 306 overview](architecture/release-1.0.0-306.md) and
-[provider onboarding runbook](runbooks/provider-onboarding.md) cover recent
-workflows. The [generated source facts](architecture/source-versions.generated.md)
+Start with the [consumer build 306 overview](architecture/release-1.0.0-306.md).
+For help, choose [provider setup](runbooks/provider-onboarding.md),
+[customer and provider workflows](runbooks/customer-and-provider-workflows.md)
+or [illustrated manuals and PDFs](public-product-links.md#build-306-manuals).
+The [generated source facts](architecture/source-versions.generated.md)
 identify the inspected files. The [native platform handbook](architecture/native-platform-handbook.md)
 explains which claims need separate device checks.
 

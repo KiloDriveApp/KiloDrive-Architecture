@@ -10,7 +10,8 @@ review before doing the next useful task.
 
 [Provider support runbook](../runbooks/provider-onboarding.md) ·
 [Source and verification scope](../current-baseline.md) ·
-[User manuals](https://kilodrive.com/manuals)
+[Illustrated guides and PDFs](../public-product-links.md#build-306-manuals) ·
+[Public release notes](https://kilodrive.com/changelog/1.0.0/build/306?surface=mobile&platform=all)
 
 ## Start with the right service
 
@@ -97,12 +98,33 @@ the estimate. Arrival and trip start still require the applicable server
 checks. See [active navigation recovery](../runbooks/active-navigation.md)
 if guidance stops.
 
+## Meet safely and protect trip access
+
+A rider can propose a safer meeting point. The original pickup and fare
+remain until the driver accepts. Check the assigned driver and vehicle
+before boarding. In **Share trip progress**, review who can open the link.
+Stop sharing if the link reaches the wrong person.
+
+[Search and matching](../runbooks/customer-and-provider-workflows.md#ride-requests-and-matching) ·
+[Pickup and sharing](../runbooks/customer-and-provider-workflows.md#pickup-and-trip-safety) ·
+[Courier handoff](../runbooks/customer-and-provider-workflows.md#courier-jobs-and-handoffs)
+
+## Give a rental team the right access
+
+Use **Manage team → Invite team member**. A colleague accepts the
+invitation with their own verified email in the invited country. Check
+the organization and permissions before switching workspaces. Fleet
+editing, image management, inspections and payouts can be delegated
+separately. [Check an invitation or missing vehicle](../runbooks/customer-and-provider-workflows.md#team-access-and-rentals).
+
 ## Find community updates and manage the account
 
 Use the calendar or map in **Local Events**, open an event and bookmark it
 to find it again. The **Notice Board** has its own saved notices. Saving
 an item and choosing whether to receive alerts are separate actions.
-Review the notification controls in **Personalization**.
+Review the notification controls in **Personalization**. Check
+[reminders and daily digests](../runbooks/customer-and-provider-workflows.md#community-and-alerts)
+separately from bookmarks.
 
 On a shared device, check the name and workspace in **Account** before
 opening documents or billing. **Account → Delete account** opens the
@@ -125,6 +147,13 @@ subscription. Manage renewal separately in the original store.
   ends without a trip, use general help. Check the original request or
   payment before sending it again.
 
-[Store purchase recovery](../runbooks/store-entitlement-reconciliation.md) ·
+When splitting a fare, the requester remains responsible for unpaid shares.
+In **Rewards & Referrals**, compare pending and available points before
+converting. A quote leaves the balance unchanged. After confirmation, match
+the result to the wallet ledger. A separate redemption can reserve points
+while fulfillment is pending.
+
+[Payments, points and referrals](../runbooks/customer-and-provider-workflows.md#payments-and-rewards) ·
+[Store plans and payouts](../runbooks/customer-and-provider-workflows.md#membership-and-payouts) ·
 [Rental recovery](../runbooks/rental-booking-recovery.md) ·
 [Customer support](https://kilodrive.com/contact)

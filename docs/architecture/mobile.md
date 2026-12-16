@@ -18,10 +18,9 @@ contracts and design principles, not privileged navigation or local credentials.
 
 The public consumer Android listing is
 [KiloDrive on Google Play](https://play.google.com/store/apps/details?id=com.kilodrive.app).
-The [rider](https://kilodrive.com/manuals/KiloDrive-Rider-Operations-Manual.pdf),
-[Transportation Provider](https://kilodrive.com/manuals/KiloDrive-Transportation-Provider-Operations-Manual.pdf) and
-[rental provider](https://kilodrive.com/manuals/KiloDrive-Vehicle-Rental-Entity-Operations-Manual.pdf) manuals describe
-user workflows. Country availability and current in-app terms remain decisive.
+The [End User and Transportation Provider manuals](../public-product-links.md#build-306-manuals)
+include illustrated workflows and downloadable PDFs. Country availability
+and current in-app terms remain decisive.
 
 ## Verified technology baseline
 

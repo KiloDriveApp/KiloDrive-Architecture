@@ -23,8 +23,9 @@ automatically cancel or price a booking. The older capability map below keeps
 its original architectural scope; consult the
 [current baseline](../current-baseline.md) for exact source provenance.
 
-The [rental provider manual](https://kilodrive.com/manuals/rental-provider)
-explains user tasks; this chapter explains the system behind them. Current
+Use the [listing guide](https://kilodrive.com/manuals/transportation-provider#listing-306)
+for owner tasks and [team access and rental checks](../runbooks/customer-and-provider-workflows.md#team-access-and-rentals)
+for a vehicle missing from a workspace or renter search. Current
 [Terms of Service](https://kilodrive.com/terms) and the country-specific booking
 disclosure govern an actual rental.
 
