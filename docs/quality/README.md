@@ -1,7 +1,7 @@
 # Quality engineering
 
-The [historical release evidence](historical-release-evidence.md) preserves
-dated execution observations separately from benefit-focused release updates.
+The [verification record](../current-baseline.md#build-306-verification)
+separates the release workflow from observed device behavior.
 
 Quality in KiloDrive means proving the promises that matter: one assignment has
 one winner, money reconciles, private data stays private, clients converge after

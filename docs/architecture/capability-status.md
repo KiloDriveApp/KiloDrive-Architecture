@@ -20,7 +20,10 @@ retroactively recertify the older matrix or establish a live deployment state.
 
 ## Current policy observation
 
-The [23 October build-248 update](release-1.0.0-248.md) records the newer, independently verified country-policy publication and remaining certification limits. It supersedes older inactive-policy descriptions for that specific release scope; the historical matrix below retains its original evidence date.
+Use [the source and verification scope](../current-baseline.md) with the
+effective country policy. The dated matrix below preserves its original
+review date. Recheck country-specific approval and availability before
+including a capability in a release.
 
 ## Review baseline and evidence anchors
 

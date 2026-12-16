@@ -1,16 +1,11 @@
 # Mobile Architecture
 
-The [consumer-198/Admin-33 update](release-1.0.0-198.md) records historical
-source improvements. [Latest source update](release-1.0.0-238.md) and
-[generated version facts](source-versions.generated.md)
-identify the current source; [current evidence](../current-baseline.md) separates
-host tests, deployment and exact signed-device/provider observations.
-
-For the current two-package boundary, security and notification flows, start
-with the [native platform handbook](native-platform-handbook.md). The
-[2026-09-30 two-app checkpoint](two-mobile-apps-and-security-2026-09-30.md)
-and [build-156 adapter history](native-adapters-and-store-billing.md) retain
-their dated evidence; neither certifies today's source build.
+Use the [consumer build 306 overview](release-1.0.0-306.md) for current
+workflows and the [provider support runbook](../runbooks/provider-onboarding.md)
+for corrections and private listings. The [source facts](source-versions.generated.md)
+and [evidence guide](../current-baseline.md) record their scope. For the
+two-package boundary, device security and notifications, start with the
+[native platform handbook](native-platform-handbook.md).
 
 KiloDrive has two Android/iOS Flutter packages. This chapter describes the
 consumer app for customer, driver, courier, rental organization and tools-only

@@ -5,12 +5,10 @@
 - **Environment:** Documentation-only review of a modified product checkout; no app installed or provider event executed for this pass
 - **Evidence:** [Source baseline](../current-baseline.md), [adapter inventory](../architecture/native-adapter-inventory.json), [generated scenario rows](native-platform-certification-matrix.csv)
 
-**2026-10-06 amendment:** The source snapshot now compares committed consumer
-`1.0.0+196`, Admin `0.1.0+33` and schema `2026.10.05.2`. The
-[release checkpoint](../architecture/release-1.0.0-196.md) records host checks,
-deployment/submission observations and remaining device/provider dependencies.
-Those bounded records do not automatically fill this scenario register with
-passing results. Original inspection metadata above is historical.
+Use the [source comparison](../architecture/source-versions.generated.md)
+for the inspected checkout and [verification record](../current-baseline.md#build-306-verification)
+for individual observations. Completing a limited set of checks never fills
+the entire scenario register.
 
 The CSV is a scenario register, **not a pass report**. It expands each
 applicable inventory capability across iOS/Android, foreground/background/
@@ -48,10 +46,9 @@ platform combinations are omitted rather than mislabeled as failures.
    notification receipt, actual sound/vibration, two-device call teardown,
    picker/cropper resume, screen-off trip location and PayPal return.
 
-The historical [build-168 handover](../runbooks/build168-operational-handover.md)
-and [2026-09-30 two-app checkpoint](../architecture/two-mobile-apps-and-security-2026-09-30.md)
-retain their own dates and evidence. Neither is silently promoted to consumer
-`1.0.0+192` or Admin `0.1.0+32` certification.
+Record the signed artifact, environment and observation time for every result.
+When a newer release changes a workflow, keep the earlier evidence with the
+artifact that was exercised.
 
 Regenerate the CSV with `python tools/native_handbook.py --write`, then run
 `python tools/native_handbook.py` and `python tools/audit_docs.py` from this

@@ -14,7 +14,7 @@ architecture by threat category.
 ## Scope and strength of evidence
 
 **2026-10-06 amendment:** The historical
-[consumer-196/Admin-33 checkpoint](../architecture/release-1.0.0-196.md)
+[consumer-196/Admin-33 checkpoint](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-196.md)
 records committed fresh-install credential/token reset, billing ownership and
 expired-transaction recovery, scoped participant/marketplace projections and
 API-gated administrative review policies. The older security review below

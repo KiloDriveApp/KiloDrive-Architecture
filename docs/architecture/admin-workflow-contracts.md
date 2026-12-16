@@ -48,10 +48,10 @@ material into a general-purpose log.
 | Recover outbox work | Queue/history/detail with guarded retry or dismissal | Outbox worker state, not a second domain command, controls delivery retry | Narrow source actions; crash, retention and operational-alert evidence pending |
 | Change reference or policy data | Selected bank/plan and governance views | Domain owner validates revision, scope and audit | Partial; many governance mutations are read-only or unavailable in mobile |
 
-The [build-196 amendment](release-1.0.0-196.md) corrects the older blanket
-claim that document viewers and membership editors were unavailable. It also
-records API policy gates separately: single-reviewer approval, review
-second-factor verification, sensitive-action verification and viewer lease.
+For review decisions use [Provider onboarding and first work](../runbooks/provider-onboarding.md).
+A document viewer and a membership editor have different permission checks.
+Verify the effective reviewer policy, recent authentication, second-factor
+requirements and viewer access for that operation.
 Disabling an additional policy does not disable capability, scope, validation,
 protected media authorization or audit. An operation remains unverified on a
 specific signed device until its retained evidence establishes that journey.

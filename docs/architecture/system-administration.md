@@ -105,8 +105,8 @@ be read as parity for the new binary.
 The menu groups authorized leaves into expandable domains and subdomains.
 Permission-aware parity tests require every registered capability to have an
 explicit disposition. This proves navigation coverage, not successful execution
-or recovery of every administrative HTTP mutation. The [current release](release-1.0.0-111.md)
-records top-up investigation contracts, vehicle compatibility and remaining evidence gaps.
+or recovery of every administrative HTTP mutation. Use the [provider onboarding runbook](../runbooks/provider-onboarding.md)
+for document review, first-vehicle recovery and approval checks.
 
 ## Authentication, recent authentication, and step-up
 

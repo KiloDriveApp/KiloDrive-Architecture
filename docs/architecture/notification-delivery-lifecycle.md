@@ -1,6 +1,6 @@
 # Notifications: authority, delivery and recipient isolation
 
-**2026-10-06 amendment:** See the [build-196 checkpoint](release-1.0.0-196.md)
+**2026-10-06 amendment:** See the [build-196 checkpoint](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-196.md)
 for committed fresh-install token rotation, current binding fences and
 marketplace attention changes. The original source inspection below retains
 its date and file anchors. Host/installation evidence does not prove audible

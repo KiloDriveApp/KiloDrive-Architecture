@@ -16,9 +16,9 @@ rules they share. It deliberately avoids route dumps and schema listings. Those
 change faster than the ownership, consistency, privacy, and recovery decisions
 an engineer needs to understand.
 
-The [build-211 update](release-1.0.0-211.md) recorded an earlier client entry point:
-Riders reach Hail a Ride, Rentals and Courier directly; an existing account can
-follow progressive courier enrollment under My Data. Courier jobs have a
+Use [consumer build 306](release-1.0.0-306.md#choose-a-trip-delivery-or-rental)
+for current booking choices and the [provider runbook](../runbooks/provider-onboarding.md)
+for courier setup. Courier jobs have a
 goods-and-custody lifecycle rather than a passenger onboard state. Enrollment,
 agreement acceptance, document review, capacity and country policy remain
 distinct gates before accepting work. A saved request, an offer, an assignment,

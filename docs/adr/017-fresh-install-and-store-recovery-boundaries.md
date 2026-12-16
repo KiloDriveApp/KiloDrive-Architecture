@@ -2,7 +2,7 @@
 
 - **Status:** Accepted/Incremental
 - **Date:** 2026-10-06
-- **Evidence:** [Committed build-196 checkpoint](../architecture/release-1.0.0-196.md)
+- **Evidence:** [Committed build-196 checkpoint](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-196.md)
 
 ## Context
 

@@ -7,8 +7,8 @@
 
 This chapter expands the [native-adapter overview](native-adapters-and-store-billing.md) without replacing its cross-platform rules. The [store-entitlement runbook](../runbooks/store-entitlement-reconciliation.md) owns shared Apple/Google decisions; the [Google-specific recovery runbook](../runbooks/google-play-billing-recovery.md) supplies operational branches. Product IDs and available country mappings belong to the API catalog, not to this hand-maintained page.
 
-**2026-10-06 amendment:** Current source is committed at the
-[build-196 checkpoint](release-1.0.0-196.md), with account/lifecycle fences and
+**2026-10-06 amendment:** The dated source is recorded at the
+[build-196 checkpoint](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-196.md), with account/lifecycle fences and
 revision-aware membership synchronization. The retained Play record is a
 production-track review submission, not confirmed live availability or a new
 licensed-purchase certificate. The original build-192 anchors above keep their

@@ -69,14 +69,12 @@ KiloDrive previously produced `trip.status_changed` messages without a registere
 handler. The correct response is to restore the release contract and replay—not
 to discard the rows.
 
-The build-168 membership incident involved four direct writers using an invalid
-zero status when the source enum's Pending value is one. Seven exact historical
-rows were then recovered with row/state/payload preconditions, rollback rehearsal
-and seven append-only audit records. Independent readback proved dispatch and
-six exact reporting facts ingested once. This queue repair did not create a
-renewal charge, alter a balance, manufacture provider cost or prove email receipt.
-Never generalize that recovery into a blanket status update; see the
-[bounded handover](build168-operational-handover.md).
+Check every producer against the current pending-state definition. A missing
+or invalid initial state can strand a valid message before a worker sees it.
+Verify the exact record, payload and state, rehearse rollback and use audited
+recovery for those records only. Confirm downstream reporting once per event.
+Queue recovery alone gives no authority to create a renewal charge or to
+claim that a message reached the recipient.
 
 ### 3. Dependency and unknown outcome
 

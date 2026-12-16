@@ -26,31 +26,15 @@ source snapshot and the distinction between implementation and certification.
 The [documentation correction record](quality/documentation-audit-2026-10-03.md)
 also records omissions, fixes and the remaining review queue.
 
-The published API documentation is a **historical curated snapshot** in the
-[API Guide](api/README.md), derived from reviewed consumer `1.0.0+172`,
-System Admin `0.1.0+16` and schema `2026.10.03.1`. It includes 528 operation
-entries and a field dictionary covering the curated subset. The
-[coverage report](api/reference/coverage.md) identifies route-derived summaries
-and fields that still need detailed semantic review. These
-are that export's source provenance, not current product versions or a claim
-that every native/provider journey is certified. See the
-[native platform handbook](architecture/native-platform-handbook.md) for the
-source observations and their certification boundaries. The
-[latest consumer source update](architecture/release-1.0.0-260.md)
-records the newer source design. [Generated version facts](architecture/source-versions.generated.md)
-keep the source baseline aligned; the current evidence guide owns deployment
-and certification observations.
+The [consumer build 306 overview](architecture/release-1.0.0-306.md) and
+[provider onboarding runbook](runbooks/provider-onboarding.md) cover recent
+workflows. The [generated source facts](architecture/source-versions.generated.md)
+identify the inspected files. The [native platform handbook](architecture/native-platform-handbook.md)
+explains which claims need separate device checks.
 
-The earlier source and bounded-release checkpoint is the
-[build-168 operational handover](runbooks/build168-operational-handover.md):
-consumer `1.0.0+168`, separate System Admin source `0.1.0+10`, and schema
-`2026.10.02.3`. It separates source tests, provider observations, configuration,
-deployment health and exact signed-device evidence. The preceding architecture checkpoint is
-[two mobile apps and security, 2026-09-30](architecture/two-mobile-apps-and-security-2026-09-30.md).
-It records consumer `1.0.0+159`, separate System Admin `0.1.0+4`, and source
-schema contract `2026.09.30.2` as inspected on that date. It is not a signed
-release or production certification. The [build 156 update](architecture/release-1.0.0-156.md)
-and [build 144 baseline](architecture/release-1.0.0-144.md) remain historical.
+The [API Guide](api/README.md) describes a historical, curated export.
+See [coverage](api/reference/coverage.md) for field-level limitations and
+[provenance](current-baseline.md#reviewed-source) before using its examples.
 
 ## Choose a path
 

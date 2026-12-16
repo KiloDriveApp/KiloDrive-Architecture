@@ -8,7 +8,7 @@ consumer `1.0.0+192`, System Admin `0.1.0+32`. The product working tree
 contains uncommitted native and API changes, so this is a source checkpoint,
 not signed-artifact or deployed-policy certification.
 
-**2026-10-06 amendment:** The [build-196 checkpoint](release-1.0.0-196.md)
+**2026-10-06 amendment:** The [build-196 checkpoint](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-196.md)
 supersedes that source observation with committed installation preparation,
 KiloDrive-owned Keychain reset and resumable fresh-install Firebase token
 rotation. Ordinary upgrades preserve unresolved payment context; a fresh

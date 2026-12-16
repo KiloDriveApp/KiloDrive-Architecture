@@ -1038,8 +1038,7 @@ Before shipping a safety-related change, ask:
 
 ## Related reading
 
-- [Build 116: signed trip-call evidence, retention and investigator workflow](release-1.0.0-116.md)
-
+- [Signed trip-call evidence and retention at the time of the original review](https://github.com/KiloDriveApp/KiloDrive-Architecture/blob/0cb8ee1b5893a13f10b0e5cbb03f70657eb471b0/docs/architecture/release-1.0.0-116.md)
 - [System context](system-context.md)
 - [Jurisdictional compliance](jurisdictional-compliance.md)
 - [Tenancy and country cells](tenancy-and-country-cells.md)

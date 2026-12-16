@@ -2,25 +2,41 @@
 
 - **Owner:** Platform operations and service owners
 - **Status:** Maintained index and operating standard
-- **Last reviewed:** 2026-10-03
+- **Last reviewed:** 2026-12-16
 - **Exercise evidence:** Maintained by each individual runbook
 - **Related architecture:** [Architecture guide](../architecture/README.md) and [system context](../architecture/system-context.md)
 
-A runbook is a decision aid for a tired engineer working under pressure. It
-should help that engineer protect users, establish facts, choose a reversible
-action, and prove recovery. It should not be a wall of commands copied from one
-person's terminal history.
+Start with the [build 306 workflow changes](../architecture/release-1.0.0-306.md)
+and [verification scope](../current-baseline.md#build-306-verification).
+For an unfinished application, open
+[Provider onboarding and first work](provider-onboarding.md) and find the last
+saved step before requesting another upload or sending a reminder.
 
 The public runbooks in this repository explain safe decision flow. Exact
 resource names, access paths, paging contacts, approved thresholds, and
 environment-specific commands remain in restricted operational material.
+
+## Classify the last result
+
+A warning may accompany a successful save. Use the [public error guide](https://kilodrive.com/help/codes)
+for the recommended action. A support code describes the situation and a
+correlation reference identifies one occurrence. Keep the reference private.
+
+1. Check whether the original action succeeded, failed before taking effect,
+   is waiting on someone else or remains uncertain.
+2. Find the authoritative record. For an uncertain write, retain the original
+   operation and revision. Check status before any retry. Reopening a screen
+   or seeing an empty list cannot establish whether a write succeeded.
+3. Restore the affected workflow through its owner. Then reopen it as the
+   intended participant, check the downstream result and record any part
+   that still needs verification.
 
 ## Runbook index
 
 | Runbook | Use it when | Recovery goal |
 | --- | --- | --- |
 | [Active navigation and pickup recovery](active-navigation.md) | Driver guidance, speed/ETA, route audio or pickup recovery fails | Restore current-trip guidance without changing lifecycle, privacy or financial authority |
-| [Build-168 operational handover](build168-operational-handover.md) | Investigating the build-168 membership, session, notification or queue checkpoint | Distinguish current authority and exact executed evidence from historical tests or unperformed certification |
+| [Provider onboarding and first work](provider-onboarding.md) | An application, correction, reminder or rental listing appears stuck | Resume the existing record and verify service readiness and visibility |
 | [API deployment](api-deployment.md) | An approved API build is being released or rolled back | Prove the intended binary and compatible schema are serving traffic |
 | [Portal and website release](portal-website-release.md) | A browser application is being released | Preserve security headers, localization, API contracts, and rollback |
 | [Content Security Policy change](csp-policy-change.md) | A Portal or corporate-site resource needs a production CSP change | Stage, probe, approve, activate, or roll back a parsed policy without weakening the web boundary |

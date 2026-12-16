@@ -1,10 +1,8 @@
 # Service Provider accounts, workspaces and memberships
 
-This chapter describes the reviewed product-source design as of 20 October
-2026. It is a guide to responsibility and recovery, not a statement that every
-country, purchase channel, service, or physical-device journey is active or
-certified. The [current baseline](../current-baseline.md) records the exact
-source revision and evidence boundary.
+[Consumer build 306](release-1.0.0-306.md) ·
+[Provider support runbook](../runbooks/provider-onboarding.md) ·
+[Evidence and limitations](../current-baseline.md)
 
 ## One person, several kinds of work
 
@@ -38,13 +36,36 @@ membership as legal or safety approval.
 | May they accept new work? | Current service readiness, country policy, capacity and membership allowance, rechecked when work is accepted. |
 | What did an interrupted action do? | Its original operation receipt and a fresh authorized read, not the last screen state. |
 
+## Where setup progress lives
+
+A check mark, an uploaded file, a review decision and permission to accept
+work answer different questions. Consider a driver who changes phones while
+waiting for review. The preparation list can be empty on the second phone
+even when the application already has both sides of the licence. The app
+should load the authorized application before suggesting another upload.
+
+| State | Owner | What survives a restart |
+| --- | --- | --- |
+| Preparing materials | The device, scoped to the account, country and service | Temporary checklist marks on that device. No document bytes or eligibility live in the list. |
+| Saving evidence | The application and its original upload operation | Confirmed items remain attached. Resolve an interrupted operation before replacing the file. |
+| Waiting for review | The submitted application and its revision | A new device can read the current state after authentication. A reminder never decides the application. |
+| Correction requested | The specific requirement and review decision | The applicant can replace the rejected item. Other accepted items remain in place. |
+| Ready to work | The country service and its active rules | Recheck vehicle, assignment and permission when going online and accepting work. |
+| Rental listing prepared | The fleet workspace and listing | The listing can stay private through review. Public visibility and availability for a date range require separate checks. |
+
+For a correction, resolve the current country membership between the
+global sign-in identity and the local provider record. The identifiers can
+differ. Recheck ownership, service, vehicle and latest decision on open.
+If the recipient changed accounts, the app must not show another person's
+file. A late notification about an accepted item can safely lead back to the
+current application.
+
 ## One Service Provider catalog
 
 The provider catalog has **Free, Silver and Gold**. Free is an indefinite,
 limited entitlement with configured reset periods, not an unreviewed trial
 that silently begins billing. Paid Silver and Gold have weekly, monthly and
-quarterly terms. The six native-store identifiers follow the exact
-`kilodrive.provider.{silver|gold}.{weekly|monthly|quarterly}` pattern.
+quarterly terms. Each tier and term must map to the correct native product.
 Apple and Google determine the actual storefront charge; a local comparison
 amount is not a billing authority. The account country and store country can
 differ. Native-store availability, country pricing and approval must be

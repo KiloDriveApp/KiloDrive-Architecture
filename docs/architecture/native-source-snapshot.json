@@ -1,11 +1,11 @@
 {
-  "reviewedDate": "2026-11-03",
-  "productSourceRevision": "3b20890db0d46c1fe0171a05a7036df8da261e79",
+  "reviewedDate": "2026-12-16",
+  "productSourceRevision": "64184fc5cea06ed619156a811767717b2a2147a5",
   "productWorkingTree": "version and contract authorities match HEAD; unrelated local work is excluded from this snapshot",
-  "consumerVersion": "1.0.0+260",
-  "systemAdminVersion": "0.1.0+51",
-  "schemaContract": "2026.11.02.1",
-  "privateOpenApiSha256": "2d2314e82f3801c0a3efea0357598fd551b5498f2e1595325e7caf37097bcb39",
+  "consumerVersion": "1.0.0+306",
+  "systemAdminVersion": "0.1.0+67",
+  "schemaContract": "2026.11.19.3",
+  "privateOpenApiSha256": "fe0ffb66889b9760f44357c513969e3611927af6919019d0d1072c2b83fa6bf6",
   "publicApiExportRevision": "1cd27c58f0fd9df6d974fab3718c3cb0b485f251",
   "publicApiExportStatus": "historical curated snapshot; not regenerated from the current product source"
 }

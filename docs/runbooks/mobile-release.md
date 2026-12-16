@@ -8,6 +8,11 @@
 
 ## Purpose and scope
 
+For consumer build 306, start with [what changed](../architecture/release-1.0.0-306.md)
+and the [verification record](../current-baseline.md#build-306-verification).
+Include the [onboarding recovery checks](provider-onboarding.md#verify-and-follow-up)
+before expanding a provider rollout.
+
 Use this runbook to produce, inspect, test, and hand off KiloDrive Android and iOS
 store artifacts from one reviewed source commit. It covers versioning, Flutter
 quality gates, native dependency/permission inspection, signed-binary checks,

@@ -1,9 +1,7 @@
 # Wallet, Membership, Billing, and Accounting
 
 For current provider navigation and source boundaries, see the
-[Service Provider platform](service-provider-platform.md). The historical
-consumer build-211 navigation is recorded in its
-[historical release chapter](release-1.0.0-211.md). Billing & Financial now makes
+[Service Provider platform](service-provider-platform.md). Billing & Financial groups
 Rewards & Referrals and Transaction resolution easier to find. Available
 points, pending points and wallet minor units are different balances. A
 referral code does not itself issue money; qualifying completed activity and

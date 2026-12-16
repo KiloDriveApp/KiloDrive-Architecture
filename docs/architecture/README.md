@@ -26,6 +26,7 @@ support, policies, releases and the consumer download.
 | [Geospatial](geospatial.md) | How are noisy locations turned into useful matching and safety signals? |
 | [Rider and driver safety](rider-driver-safety.md) | How do prevention, trip protection, RideCheck, emergency actions, evidence, and human response protect both marketplace participants? |
 | [Marketplace product lifecycles](marketplace-product-lifecycles.md) | How do scheduled/multi-stop rides, intelligence, driver tools, family/business travel, courier, rentals, reputation, and support remain durable and recoverable? |
+| [Delivery contacts and handoff](delivery-wizard-optional-contacts.md) | How should a sender handle missing contact details or an interrupted order? |
 | [Service Provider platform](service-provider-platform.md) | How do registration intent, workspaces, distinct service readiness, shared Free/Silver/Gold membership and organization teams fit together? |
 | [Rental risk and marketplace intelligence](rental-risk-and-marketplace-intelligence.md) | Why are reviewed rental disclosures and advisory analytics separate from automatic safety, pricing and financial decisions? |
 | [Jurisdictional compliance](jurisdictional-compliance.md) | How do country dossiers, shard controls, effective rules, approvals, and evidence support lawful country operations? |
@@ -53,18 +54,13 @@ support, policies, releases and the consumer download.
 | [Scaling and capacity](scaling-and-capacity.md) | How do we model load, find the first bottleneck, and scale without guessing? |
 | [Plugins and extension points](plugins-and-extension-points.md) | Where can providers change without leaking SDK details into business logic? |
 
-The [2026-09-30 two-app source checkpoint](two-mobile-apps-and-security-2026-09-30.md)
-records the later local `1.0.0+159` consumer and `0.1.0+4` Admin architecture;
-it is not signed-release evidence. The [build 156 update](release-1.0.0-156.md)
-and [build 144 update](release-1.0.0-144.md) remain historical snapshots.
-
 ## Three mental models worth keeping
 
-Read the [latest source update](release-1.0.0-238.md) and
-[generated version facts](source-versions.generated.md). The
-[consumer-223 update](release-1.0.0-223.md) remains historical.
-The [current baseline](../current-baseline.md) owns execution and deployment
-scope. Earlier release chapters retain their original evidence.
+Read the [consumer build 306 overview](release-1.0.0-306.md) with the
+[generated version facts](source-versions.generated.md) and
+[verification scope](../current-baseline.md#build-306-verification).
+The [provider runbook](../runbooks/provider-onboarding.md) applies these
+ideas to support questions.
 
 ### 1. Ownership before access
 
@@ -89,11 +85,3 @@ database lock and condition make competing accepts deterministic.
 
 These models are repeated throughout the documentation because they explain
 many of the failure modes documented in this repository.
-
-## Delivery wizard source update — 15 October 2026
-
-See [optional contacts and clearer wizard navigation](delivery-wizard-optional-contacts.md) for consumer 215 source behavior, security boundaries and focused verification. Deployment and store availability are not asserted.
-
-The [build-223 chapter](release-1.0.0-223.md) records the subsequent Simple/Advanced
-booking paths, unit preferences and profile display boundary. The build-215
-chapter remains historical rather than being relabelled as current.

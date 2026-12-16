@@ -1,16 +1,24 @@
 # KiloDrive Architecture & Operations Runbooks
 
-KiloDrive is a transportation marketplace with more moving parts than a typical
-CRUD application. A rider can publish a trip, several drivers can receive it at
-nearly the same time, bids can change while phones move between networks, and a
-wallet payment may complete even when a notification provider is unavailable.
-That combination makes the system interestingâ€”and occasionally unforgiving.
+KiloDrive connects riders with drivers, senders with couriers, and renters
+with vehicle owners. This guide follows a request from the phone to the
+service that can confirm its outcome. Use it to understand who can act,
+what gets saved and how to help someone resume interrupted work.
 
-This repository explains how KiloDrive is designed, secured, and operated. It
-is written for junior and mid-level engineers who want to understand the
-reasoning behind the design, not merely memorize component names. Wherever a
-choice has a cost, the documentation says so. Wherever production taught us a
-painful lesson, the lesson is recorded beside the design it changed.
+## Build 306
+
+[Read the changes](docs/architecture/release-1.0.0-306.md) ·
+[Help a provider finish setup](docs/runbooks/provider-onboarding.md) ·
+[Check the evidence](docs/current-baseline.md#build-306-verification)
+
+| Where someone stops | Where to start |
+| --- | --- |
+| A driver has only a licence photo | [Save the first upload, pause and resume](docs/architecture/release-1.0.0-306.md#start-a-driver-application-with-one-photo) |
+| An applicant needs to replace one document | [Find the exact vehicle and decision](docs/runbooks/provider-onboarding.md#driver-application-and-corrections) |
+| A courier sees setup again | [Identify the next required courier check](docs/runbooks/provider-onboarding.md#courier-setup-without-duplicate-work) |
+| A rental owner wants to list a vehicle during business review | [Prepare privately and verify renter visibility](docs/runbooks/provider-onboarding.md#rental-vehicle-saved-but-missing-from-search) |
+| A customer wants to change a pickup, repeat a trip or compare rentals | [Review the route, dates and payment](docs/architecture/release-1.0.0-306.md#choose-a-trip-delivery-or-rental) |
+| A provider is approved but has no offers | [Check availability and dispatch](docs/runbooks/dispatching.md) |
 
 > **Publication boundary:** credentials, signing keys, tokens, cloud account
 > identifiers, private addresses, production connection strings, customer data
@@ -28,18 +36,9 @@ read the [user manuals](https://kilodrive.com/manuals) or
 are linked from the [official product-links guide](docs/public-product-links.md).
 The separate System Admin app is not the public consumer download.
 
-[Documentation guide](docs/README.md) Â· [Glossary](GLOSSARY.md) Â·
-[Contributing](CONTRIBUTING.md) Â· [Security reporting](SECURITY.md) Â·
+[Documentation guide](docs/README.md) · [Glossary](GLOSSARY.md) ·
+[Contributing](CONTRIBUTING.md) · [Security reporting](SECURITY.md) ·
 [Publication notice](NOTICE.md)
-
-The [latest source update](docs/architecture/release-1.0.0-260.md) describes
-in-app driver navigation, full-screen speed and ETA, audio recovery and
-membership-configured pickup arrival distances. The
-[build-250 history](docs/architecture/release-1.0.0-250.md) preserves its
-trip-sharing and rental-journey evidence. The
-[build-248 update](docs/architecture/release-1.0.0-248.md) retains its dated
-country-policy and manual evidence. Source availability, country policy,
-store distribution and physical-device certification are distinct claims.
 
 ## Start here
 
@@ -62,9 +61,9 @@ For HTTP contracts, start with the [KiloDrive API Guide](docs/api/README.md).
 It includes plain-English endpoint purposes, a linked field dictionary,
 authentication/tenancy rules, money and timestamp conventions, safe recovery,
 workflow guides and a curated OpenAPI export. The
-[documentation baseline](#documentation-baselines) below agrees with the
-[published manifest](docs/api/openapi/manifest.json). Publication does not grant
-partner or administrator access or certify every production dependency.
+[documentation baseline](#documentation-baselines) distinguishes the reviewed
+consumer source from the [published API export](docs/api/openapi/manifest.json).
+Public documentation grants no partner or administrator access.
 
 | What you need | Start with |
 | --- | --- |
@@ -82,59 +81,59 @@ partner or administrator access or certify every production dependency.
 If this is your first day with a sharded, realtime platform, use the following
 reading order. It builds one idea at a time:
 
-1. [System context](docs/architecture/system-context.md) â€” what KiloDrive does
+1. [System context](docs/architecture/system-context.md) — what KiloDrive does
    and where the important trust boundaries sit.
-2. [Product and operational doctrine](docs/governance/product-and-operational-doctrine.md) â€”
+2. [Product and operational doctrine](docs/governance/product-and-operational-doctrine.md) —
    the rules that connect product intent, security, money, safety, failure
    recovery, honest status, and production evidence.
-3. [Tenancy and country cells](docs/architecture/tenancy-and-country-cells.md) â€”
+3. [Tenancy and country cells](docs/architecture/tenancy-and-country-cells.md) —
    why identity is global while trips and money remain country-local.
-4. [Entity identification](docs/architecture/entity-identification.md) â€” why
+4. [Entity identification](docs/architecture/entity-identification.md) — why
    UUIDv7 is used and why public support IDs are not database keys.
-5. [Realtime and asynchronous processing](docs/architecture/realtime-and-events.md) â€”
+5. [Realtime and asynchronous processing](docs/architecture/realtime-and-events.md) —
    the difference between durable truth and fast delivery.
-6. [Geospatial processing](docs/architecture/geospatial.md) â€” how location,
+6. [Geospatial processing](docs/architecture/geospatial.md) — how location,
    route matching, and deviation detection work without treating noisy GPS as
    perfect evidence.
-7. [Rider and driver safety](docs/architecture/rider-driver-safety.md) â€” how
+7. [Rider and driver safety](docs/architecture/rider-driver-safety.md) — how
    eligibility, pre-trip confirmation, RideCheck, emergency actions, evidence,
    and human response protect both sides of a trip.
-8. [Marketplace product lifecycles](docs/architecture/marketplace-product-lifecycles.md) â€”
+8. [Marketplace product lifecycles](docs/architecture/marketplace-product-lifecycles.md) —
    how scheduled and multi-stop rides, driver business tools, family/business
    travel, courier, rentals, reputation, and support remain recoverable.
    The [Service Provider platform](docs/architecture/service-provider-platform.md)
    explains common onboarding, workspaces, memberships and organization grants.
    [Risk and intelligence boundaries](docs/architecture/rental-risk-and-marketplace-intelligence.md)
    separates rental screening from marketplace analytics and automation.
-9. [Jurisdictional compliance](docs/architecture/jurisdictional-compliance.md) â€”
+9. [Jurisdictional compliance](docs/architecture/jurisdictional-compliance.md) —
    how country dossiers, shard gates, effective rules, approvals, and retained
    evidence turn legal requirements into enforceable operations.
-10. [Financial systems](docs/architecture/financial-systems.md) â€” wallets,
+10. [Financial systems](docs/architecture/financial-systems.md) — wallets,
    holds, double-entry journals, idempotency, and reconciliation.
-11. [Rental marketplace](docs/architecture/rental-marketplace.md) â€” how fleet,
+11. [Rental marketplace](docs/architecture/rental-marketplace.md) — how fleet,
     availability, payment authorization, evidence, deposits, and disputes form
     one lifecycle.
-12. [System Administration](docs/architecture/system-administration.md) â€” how
+12. [System Administration](docs/architecture/system-administration.md) — how
     capabilities, country workspaces, work queues, investigations, step-up,
     audit, and safe recovery fit together.
     The [System Admin mobile app](docs/architecture/system-admin-mobile-app.md)
     chapter describes the separate operator client and its current limits.
-13. [Runbook fundamentals](docs/runbooks/README.md) â€” how to diagnose and recover
+13. [Runbook fundamentals](docs/runbooks/README.md) — how to diagnose and recover
     production safely.
 14. [Public quality assurance and concurrency guarantees](docs/quality/public-assurance-and-concurrency.md)
-    and [testing and verification](docs/quality/testing-and-verification.md) â€”
+    and [testing and verification](docs/quality/testing-and-verification.md) —
     how outcome-oriented coverage, invariants, negative authorization, races,
     failure injection, real boundaries, and signed artifacts become release
     evidence.
-15. [Runtime boundaries and certification](docs/architecture/runtime-boundaries-and-certification.md) â€”
+15. [Runtime boundaries and certification](docs/architecture/runtime-boundaries-and-certification.md) —
     how anonymous tenancy, public routes, hardened failures, typed clients,
     work queues, negotiated fares, realtime recovery, and capacity proof fit
     together.
-16. [Runtime profiles](docs/architecture/runtime-profiles.md) â€” how the modular
+16. [Runtime profiles](docs/architecture/runtime-profiles.md) — how the modular
     monolith can run as Public API, realtime gateway, country worker, media
     worker, reporting worker, or the compatibility Combined host without
     splitting a country-cell transaction.
-17. [Authoritative foreign exchange](docs/architecture/authoritative-foreign-exchange.md) â€”
+17. [Authoritative foreign exchange](docs/architecture/authoritative-foreign-exchange.md) —
     how reviewed rates, fee policy, immutable quotes, transaction snapshots,
     configurable approval controls, and reconciliation keep cross-currency money honest.
 
@@ -243,7 +242,7 @@ state must still explain what happened.
 
 | Area | Primary implementation | Responsibility |
 | --- | --- | --- |
-| API | ASP.NET Core on .NET 9 | Authentication, authorization, workflows, validation, country routing, durable commands and queries |
+| API | ASP.NET Core on .NET 10 | Authentication, authorization, workflows, validation, country routing, durable commands and queries |
 | Operations portal | ASP.NET Core MVC | Administrative and operational workflows through the API |
 | Corporate website | ASP.NET Core Razor Pages | Public content and calculators backed by reviewed API contracts |
 | Consumer mobile | Flutter 3.41 / Dart 3.11 | Rider, driver, rental, and tools-only workspaces; no operative System Admin UI |
@@ -336,7 +335,7 @@ versions worth remembering:
   an on-call engineer that something is wrong; normalized table, column, index,
   and foreign-key differences tell them what to inspect.
 - **Optional providers need honest degraded states.** Missing LiveKit, maps, or
-  messaging configuration should be visible and boundedâ€”not converted into a
+  messaging configuration should be visible and bounded—not converted into a
   confusing generic error or an infinite loader.
 - **Secret redaction must cover URLs.** OAuth tokens and SignalR access tokens
   can leak through query strings even when request bodies are masked.
@@ -376,7 +375,7 @@ versions worth remembering:
 - [API architecture](docs/architecture/api.md)
 - [Mobile architecture](docs/architecture/mobile.md)
 - [Native adapters and store billing](docs/architecture/native-adapters-and-store-billing.md)
-- [Consumer 196 and System Admin 33 checkpoint](docs/architecture/release-1.0.0-196.md)
+- [Build 306 workflow changes](docs/architecture/release-1.0.0-306.md)
 - [Portal and website](docs/architecture/portal-and-website.md)
 - [System Administration](docs/architecture/system-administration.md)
 - [System Admin mobile app](docs/architecture/system-admin-mobile-app.md)
@@ -414,7 +413,7 @@ versions worth remembering:
 ### Operations and decisions
 
 - [Runbook index](docs/runbooks/README.md)
-- [Build-168 operational handover](docs/runbooks/build168-operational-handover.md)
+- [Provider onboarding and first work](docs/runbooks/provider-onboarding.md)
 - [Native-store entitlement reconciliation](docs/runbooks/store-entitlement-reconciliation.md)
 - [Testing and verification](docs/quality/testing-and-verification.md)
 - [Architecture Decision Records](docs/adr/README.md)
@@ -491,8 +490,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full writing and review guide.
 
 ## Status language
 
-Every chapter separates **source maturity**â€”Implemented, Incremental, or
-Plannedâ€”from **deployment state**â€”Configurable, Uncertified, Certified, Active,
+Every chapter separates **source maturity**—Implemented, Incremental, or
+Planned—from **deployment state**—Configurable, Uncertified, Certified, Active,
 or Unavailable. Operational policy names a required procedure and its retained
 evidence; it is not a maturity level. Read the exact definitions in the
 [product and operational doctrine](docs/governance/product-and-operational-doctrine.md).
@@ -508,27 +507,23 @@ jurisdiction-specific approval.
 
 ## Documentation baselines
 
-The latest source observation is **2026-11-03**, at committed product revision
-`3b20890db0d46c1fe0171a05a7036df8da261e79`. The
-[consumer-260 update](docs/architecture/release-1.0.0-260.md)
-summarizes the implemented improvements. [Generated version facts](docs/architecture/source-versions.generated.md)
-bind the source baseline to the authoritative pubspecs and schema constant.
-Deployment observations and certification scope belong in the
-[current evidence guide](docs/current-baseline.md), not release announcements.
-The separate [API manifest](docs/api/openapi/manifest.json) remains a curated
-**2026-10-03 historical export**, not a current contract regeneration. Read the
-[current baseline guide](docs/current-baseline.md) before combining those two
-snapshots. Neither proves store availability or a live deployment.
+The [source comparison](docs/architecture/source-versions.generated.md) on
+**2026-12-16** used consumer revision
+`64184fc5cea06ed619156a811767717b2a2147a5`. System Admin and the server
+have independent release schedules. Check their actual deployment records
+before choosing operational settings. The [evidence guide](docs/current-baseline.md)
+distinguishes these source files from the older
+[public API export](docs/api/openapi/manifest.json).
 
 | Item | Reviewed snapshot |
 | --- | --- |
-| Consumer app source, current observation | `1.0.0+260` |
-| System Admin app source, current observation | `0.1.0+51` |
-| Schema contract, current observation | `2026.11.02.1` |
+| Consumer app source, current observation | `1.0.0+306` |
+| System Admin app source, current observation | `0.1.0+67` |
+| Schema contract, current observation | `2026.11.19.3` |
 | Complete private canonical API, older export | 996 paths / 1,123 operations |
 | Curated public API, older export | 459 paths / 528 operations / 659 models / 5,012 model properties |
 | Public dependency baseline | 117 direct/override package coordinates; not the full release SBOM |
-| API/runtime and database families | .NET 9 and MySQL 8 |
+| API/runtime and database families | .NET 10 and MySQL 8 |
 | Mobile locales | `en`, `es`, `fr`, `ja`, `zh_Hans`, `zh_Hant` |
 
 The API is versioned under `/api/v1/...`. Compatibility `/api/...` aliases have
@@ -538,20 +533,10 @@ contracts are excluded from the public export. The
 [coverage report](docs/api/reference/coverage.md) separates reviewed semantics
 from route-derived descriptions and remaining field explanations.
 
-### Historical checkpoints
-
-| Checkpoint | Original scope |
-| --- | --- |
-| [Build 215 delivery wizard](docs/architecture/delivery-wizard-optional-contacts.md) | Dated 15 October 2026 source behavior for optional contacts and clearer wizard navigation; no store or deployment assertion |
-| [Build 168 handover](docs/runbooks/build168-operational-handover.md) | Consumer `1.0.0+168`, Admin `0.1.0+10`, schema `2026.10.02.3`; bounded release observations for that candidate |
-| [2026-09-30 two-app checkpoint](docs/architecture/two-mobile-apps-and-security-2026-09-30.md) | Consumer `1.0.0+159`, Admin `0.1.0+4`, schema `2026.09.30.2`; the earlier app split and then-open work |
-| [Build 156 update](docs/architecture/release-1.0.0-156.md) | Historical source/release documentation and consolidated public changes |
-| [Build 144 baseline](docs/architecture/release-1.0.0-144.md) | Earlier architecture and API snapshot; retain its original date, counts and evidence |
-
-Historical results stay attached to their original build and environment. The
+For independent verification use the
 [Admin workflow map](docs/architecture/admin-workflow-contracts.md),
 [critical journeys](docs/diagrams/admin-critical-journeys.md) and
-[two-app release runbook](docs/runbooks/two-app-release-and-compatibility.md)
-explain how to collect fresh evidence without relabeling an older pass.
+[two-app release runbook](docs/runbooks/two-app-release-and-compatibility.md).
+Dated evidence stays with the original artifact in version control.
 
-Copyright Â© 2026 KiloDrive Inc. See [NOTICE.md](NOTICE.md).
+Copyright © 2026 KiloDrive Inc. See [NOTICE.md](NOTICE.md).

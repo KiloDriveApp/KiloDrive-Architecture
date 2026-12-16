@@ -5,19 +5,10 @@
 - **Last verified:** 2026-10-05 source review
 - **Environment:** Local modified product checkout; no new signed-store purchase or notification exercise
 - **Evidence:** [Current source baseline](../current-baseline.md) and [native certification matrix](../quality/native-platform-certification-matrix.md)
-- **Last exercised:** Historical build-167 licensed Play observations only; no current-build iOS exercise
+- **Last exercised:** No complete signed-device exercise recorded for build 306
 - **Related architecture:** [Financial systems](../architecture/financial-systems.md) and [Native adapters and store billing](../architecture/native-adapters-and-store-billing.md)
 
 ## Trigger
-
-**2026-10-06 amendment:** Use the committed
-[build-196 checkpoint](../architecture/release-1.0.0-196.md) for the current
-membership synchronization and unfinished-Apple-transaction branches. The
-original native inspection below keeps its date; that checkpoint was consumer
-`1.0.0+196`, Admin `0.1.0+33`, schema `2026.10.05.2`. Use the
-[generated version facts](../architecture/source-versions.generated.md) for
-current source and the [current baseline](../current-baseline.md) for execution scope. Host checks and store
-submission do not establish a complete signed-iPhone recovery exercise.
 
 Use this runbook when a purchase remains pending, a renewal/cancellation/refund
 is not reflected, provider notifications are stale, acknowledgement approaches
@@ -99,13 +90,13 @@ price or blame a missing product on currency conversion.
 
 ## Apple StoreKit decision path
 
-**Owner:** Membership and Store Billing Platform. **Last source-verified:**
-2026-10-05, product revision
-[`8bfe08881bce51535d1165552f2d5be8e05fc872`](https://github.com/KiloDriveApp/KiloDrive/tree/8bfe08881bce51535d1165552f2d5be8e05fc872),
-consumer source `1.0.0+192`. This review did not execute an iPhone or inspect
-current App Store Connect settings. The product working tree contained
-uncommitted billing edits; do not treat them as a signed-build result. See the
-[Apple architecture and authority table](../architecture/native-adapters-and-store-billing.md#apple-storekit-2-and-subscriptions).
+A customer can see **Gold** today and a scheduled change to **Silver** at
+renewal. Compare the effective dates on both records before escalating a
+mismatch. A scheduled change must not immediately replace the active period.
+Restore against the original beneficiary. On a shared phone, a different
+KiloDrive account must never receive the earlier user's subscription.
+
+See the [Apple architecture and authority table](../architecture/native-adapters-and-store-billing.md#apple-storekit-2-and-subscriptions).
 
 ```mermaid
 flowchart TD
@@ -169,14 +160,3 @@ Stop automated repair for conflicting provider accounts, invalid signatures,
 environment mismatch, dual entitlement, unknown product/term, missing price
 evidence or financial mismatch. Preserve evidence and route to the restricted
 membership exception queue.
-
-## Historical handover and candidate-specific evidence
-
-Use the [current baseline](../current-baseline.md) for source provenance and the
-[build-168 handover](build168-operational-handover.md) for its historical
-source and deployment checkpoint. Automated first-token context recovery and
-pending-refund workflow tests cover controlled provider boundaries, not a
-physical first-purchase kill or genuine provider refund. Historical Play
-purchase/cancellation and RTDN observations remain attributed to their tested
-build. A fresh post-fix renewal charge, iOS physical quarterly lifecycle and
-Apple production notification activation still require their own observations.
