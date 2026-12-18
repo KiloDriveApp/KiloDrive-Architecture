@@ -11,7 +11,7 @@ to troubleshoot a saved application, correction or listing.
 | Item | Inspected value | Meaning |
 | --- | --- | --- |
 | Review date | 2026-12-18 | Source comparison and retained release-record review |
-| Product source revision | `57c53ec5d3ea20619bc58c3f84c08a8dd68f03e4` | Committed version/contract authorities; unrelated working-tree edits are excluded |
+| Product source revision | `bd12b53e9fb6acb3574b2796ded86f9163fe5a23` | Committed version/contract authorities; unrelated working-tree edits are excluded |
 | Consumer source | `1.0.0+307` | Read from the consumer pubspec; not a store-availability assertion |
 | System Admin source | `0.1.0+67` | Companion pubspec in the consumer checkout only |
 | Schema contract | `2026.11.19.3` | Companion server source in the consumer checkout only |
@@ -43,6 +43,14 @@ not quality scores or certification percentages.
 
 The December 18 checks separate phone behavior, production responses and
 store distribution. Verify the current release status in each console.
+
+The original [Android 307 sources](https://github.com/KiloDriveApp/KiloDrive/tree/c3541a4568c65dd8170995c8a89b0ea7e681daa1/src/client/mobile)
+and the [revised iOS 307 sources](https://github.com/KiloDriveApp/KiloDrive/tree/bd12b53e9fb6acb3574b2796ded86f9163fe5a23/src/client/mobile)
+contain the six-service welcome experience. The revision isolates the
+planner from network implementations, checks rental response data before
+it reaches the screen and labels the French rental filter **Catégorie**.
+The focused rerun passed 86 checks including the four previously failing
+localization and dependency checks. The inventory limits stayed in place.
 
 | Evidence | Confirmed | Still needs separate evidence |
 | --- | --- | --- |

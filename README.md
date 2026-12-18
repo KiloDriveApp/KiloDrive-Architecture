@@ -532,7 +532,7 @@ jurisdiction-specific approval.
 
 The [source comparison](docs/architecture/source-versions.generated.md) on
 **2026-12-18** used consumer revision
-`57c53ec5d3ea20619bc58c3f84c08a8dd68f03e4`. System Admin and the server
+`bd12b53e9fb6acb3574b2796ded86f9163fe5a23`. System Admin and the server
 have independent release schedules. Check their actual deployment records
 before choosing operational settings. The [evidence guide](docs/current-baseline.md)
 distinguishes these source files from the older
