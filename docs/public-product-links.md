@@ -1,11 +1,18 @@
 # Official KiloDrive product links
 
 Choose a guide by task. The online editions include illustrated steps and
-the PDFs work offline. On 16 December 2026, both PDF covers showed **Build
-306, Edition 7**. Drivers, couriers, fleet owners and rental teams share
+the PDFs work offline. On 18 December 2026, both PDF covers showed **Build
+307, Edition 8.0**. Drivers, couriers, fleet owners and rental teams share
 the Transportation Provider manual.
 
-## Build 306 manuals
+## Build 307 manuals
+
+Start with the new screens in the [customer guide](https://kilodrive.com/jm/manuals/end-user#explore-307)
+or the [earning guide](https://kilodrive.com/jm/manuals/transportation-provider#explore-307).
+Walk through a [delivery preview](https://kilodrive.com/jm/manuals/end-user#plan-delivery-307)
+or [compare rental vehicles](https://kilodrive.com/jm/manuals/end-user#compare-307).
+A rental owner can [preview the listing steps](https://kilodrive.com/jm/manuals/transportation-provider#plan-owner-307)
+before registering.
 
 | Guide | Open a section | Download |
 | --- | --- | --- |
@@ -23,7 +30,7 @@ alerts, start with [customer and provider workflows](runbooks/customer-and-provi
 | KiloDrive website | [kilodrive.com](https://kilodrive.com/) | Start with the country-aware public site and select the relevant market. |
 | User manuals | [Manual library](https://kilodrive.com/manuals) | Find the current public guides and their downloadable editions. |
 | Contact and support | [Contact KiloDrive](https://kilodrive.com/contact) | Public enquiries; use in-app support for an account-specific case. |
-| Product updates | [What changed in build 306](https://kilodrive.com/changelog/1.0.0/build/306?surface=mobile&platform=all) | User-facing release and change information. |
+| Product updates | [What changed in build 307](https://kilodrive.com/changelog/1.0.0/build/307?surface=mobile&platform=all) | User-facing release and change information. |
 | Privacy Policy | [Privacy Policy](https://kilodrive.com/privacy) | Public notice about data handling and user choices. |
 | Cookie Policy | [Cookie Policy](https://kilodrive.com/cookie-policy) | Website storage, measurement and preferences. |
 | Data protection | [Data protection](https://kilodrive.com/data-protection) | Public overview of privacy governance and rights. |

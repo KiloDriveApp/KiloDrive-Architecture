@@ -1,6 +1,6 @@
 # Delivery contacts and handoff
 
-The [build 306 workflow guide](release-1.0.0-306.md#choose-a-trip-delivery-or-rental)
+The [build 307 workflow guide](release-1.0.0-307.md#choose-a-trip-delivery-or-rental)
 covers job types, route previews and offers. Use this page when a requester
 does not have a recipient phone number or loses a connection during booking.
 

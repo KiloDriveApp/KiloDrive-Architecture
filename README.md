@@ -5,20 +5,38 @@ with vehicle owners. This guide follows a request from the phone to the
 service that can confirm its outcome. Use it to understand who can act,
 what gets saved and how to help someone resume interrupted work.
 
-## Build 306
+## Build 307 · Explore first
 
-[Read the changes](docs/architecture/release-1.0.0-306.md) ·
+**Open KiloDrive and plan a trip before you create an account.** The new
+home screen puts six services within reach. Choose a ride, send a package
+or compare rentals. Switch to earning and see what it takes to drive,
+deliver or list a vehicle. Existing members can go straight to sign-in.
+
+<p align="center">
+  <img width="22%" alt="Welcome screen with optional trip alerts" src="docs/images/explore-307/01-tour.png">
+  <img width="22%" alt="Choose a ride, delivery or rental" src="docs/images/explore-307/04-customer.png">
+  <img width="22%" alt="Plan a ride before signing in" src="docs/images/explore-307/plan-ride.png">
+  <img width="22%" alt="Explore earning opportunities" src="docs/images/explore-307/05-provider.png">
+</p>
+
+*Samsung Galaxy S10e · Build 307 · Demonstration workspace*
+
+[Plan a first ride](https://kilodrive.com/jm/manuals/end-user#plan-ride-307) ·
+[Compare vehicles](https://kilodrive.com/jm/manuals/end-user#compare-307) ·
+[Start driving](https://kilodrive.com/jm/manuals/transportation-provider#plan-driver-307)
+
+[Read the changes](docs/architecture/release-1.0.0-307.md) ·
 [Help a provider finish setup](docs/runbooks/provider-onboarding.md) ·
 [Resolve a customer or provider issue](docs/runbooks/customer-and-provider-workflows.md) ·
-[Check the evidence](docs/current-baseline.md#build-306-verification)
+[Check the evidence](docs/current-baseline.md#build-307-verification)
 
 | Where someone stops | Where to start |
 | --- | --- |
-| A driver has only a licence photo | [Save the first upload, pause and resume](docs/architecture/release-1.0.0-306.md#start-a-driver-application-with-one-photo) |
+| A driver has only a licence photo | [Save the first upload, pause and resume](docs/architecture/release-1.0.0-307.md#start-a-driver-application-with-one-photo) |
 | An applicant needs to replace one document | [Find the exact vehicle and decision](docs/runbooks/provider-onboarding.md#driver-application-and-corrections) |
 | A courier sees setup again | [Identify the next required courier check](docs/runbooks/provider-onboarding.md#courier-setup-without-duplicate-work) |
 | A rental owner wants to list a vehicle during business review | [Prepare privately and verify renter visibility](docs/runbooks/provider-onboarding.md#rental-vehicle-saved-but-missing-from-search) |
-| A customer wants to change a pickup, repeat a trip or compare rentals | [Review the route, dates and payment](docs/architecture/release-1.0.0-306.md#choose-a-trip-delivery-or-rental) |
+| A customer wants to change a pickup, repeat a trip or compare rentals | [Review the route, dates and payment](docs/architecture/release-1.0.0-307.md#choose-a-trip-delivery-or-rental) |
 | A request has no offers | [Check the rider search and driver workspace](docs/runbooks/customer-and-provider-workflows.md#ride-requests-and-matching) |
 | The pickup changed or a trip link went to the wrong person | [Confirm the meeting point or stop sharing](docs/runbooks/customer-and-provider-workflows.md#pickup-and-trip-safety) |
 | A wallet credit, fare split or referral is missing | [Match the balance to the original action](docs/runbooks/customer-and-provider-workflows.md#payments-and-rewards) |
@@ -380,7 +398,7 @@ versions worth remembering:
 - [API architecture](docs/architecture/api.md)
 - [Mobile architecture](docs/architecture/mobile.md)
 - [Native adapters and store billing](docs/architecture/native-adapters-and-store-billing.md)
-- [Build 306 workflow changes](docs/architecture/release-1.0.0-306.md)
+- [Build 307 workflow changes](docs/architecture/release-1.0.0-307.md)
 - [Portal and website](docs/architecture/portal-and-website.md)
 - [System Administration](docs/architecture/system-administration.md)
 - [System Admin mobile app](docs/architecture/system-admin-mobile-app.md)
@@ -513,8 +531,8 @@ jurisdiction-specific approval.
 ## Documentation baselines
 
 The [source comparison](docs/architecture/source-versions.generated.md) on
-**2026-12-16** used consumer revision
-`64184fc5cea06ed619156a811767717b2a2147a5`. System Admin and the server
+**2026-12-18** used consumer revision
+`57c53ec5d3ea20619bc58c3f84c08a8dd68f03e4`. System Admin and the server
 have independent release schedules. Check their actual deployment records
 before choosing operational settings. The [evidence guide](docs/current-baseline.md)
 distinguishes these source files from the older
@@ -522,7 +540,7 @@ distinguishes these source files from the older
 
 | Item | Reviewed snapshot |
 | --- | --- |
-| Consumer app source, current observation | `1.0.0+306` |
+| Consumer app source, current observation | `1.0.0+307` |
 | System Admin app source, current observation | `0.1.0+67` |
 | Schema contract, current observation | `2026.11.19.3` |
 | Complete private canonical API, older export | 996 paths / 1,123 operations |

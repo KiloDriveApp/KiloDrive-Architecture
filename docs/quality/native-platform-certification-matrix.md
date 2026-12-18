@@ -6,7 +6,7 @@
 - **Evidence:** [Source baseline](../current-baseline.md), [adapter inventory](../architecture/native-adapter-inventory.json), [generated scenario rows](native-platform-certification-matrix.csv)
 
 Use the [source comparison](../architecture/source-versions.generated.md)
-for the inspected checkout and [verification record](../current-baseline.md#build-306-verification)
+for the inspected checkout and [verification record](../current-baseline.md#build-307-verification)
 for individual observations. Completing a limited set of checks never fills
 the entire scenario register.
 

@@ -8,8 +8,8 @@
 
 ## Purpose and scope
 
-For consumer build 306, start with [what changed](../architecture/release-1.0.0-306.md)
-and the [verification record](../current-baseline.md#build-306-verification).
+For consumer build 307, start with [what changed](../architecture/release-1.0.0-307.md)
+and the [verification record](../current-baseline.md#build-307-verification).
 Include the [onboarding recovery checks](provider-onboarding.md#verify-and-follow-up)
 before expanding a provider rollout.
 

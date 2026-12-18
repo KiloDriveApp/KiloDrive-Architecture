@@ -1,6 +1,6 @@
 # Quality engineering
 
-The [verification record](../current-baseline.md#build-306-verification)
+The [verification record](../current-baseline.md#build-307-verification)
 separates the release workflow from observed device behavior.
 
 Quality in KiloDrive means proving the promises that matter: one assignment has

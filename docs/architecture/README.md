@@ -56,9 +56,9 @@ support, policies, releases and the consumer download.
 
 ## Three mental models worth keeping
 
-Read the [consumer build 306 overview](release-1.0.0-306.md) with the
+Read the [consumer build 307 overview](release-1.0.0-307.md) with the
 [generated version facts](source-versions.generated.md) and
-[verification scope](../current-baseline.md#build-306-verification).
+[verification scope](../current-baseline.md#build-307-verification).
 Use the [provider setup runbook](../runbooks/provider-onboarding.md) for
 applications and the [customer and provider runbook](../runbooks/customer-and-provider-workflows.md)
 for trips, money, safety, fleet access and community alerts.

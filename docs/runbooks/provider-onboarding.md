@@ -1,9 +1,32 @@
 # Provider onboarding and first work
 
 - **Owner:** Provider operations with the identity, fleet and dispatch teams
-- **Status:** Operational guidance for the consumer build 306 workflows
-- **Last exercised:** No complete signed-device exercise recorded here. [Evidence scope](../current-baseline.md#build-306-verification) separates the observed checks.
+- **Status:** Operational guidance for the consumer build 307 workflows
+- **Last exercised:** No complete signed-device exercise recorded here. [Evidence scope](../current-baseline.md#build-307-verification) separates the observed checks.
 - **Related architecture:** [Service Provider platform](../architecture/service-provider-platform.md), [notifications](../architecture/notification-delivery-lifecycle.md) and [documents](../architecture/documents-media-voice.md)
+
+## From exploring to applying
+
+A visitor can compare driving, courier work and renting out a vehicle.
+Opening a checklist does not submit an application. Ask which service
+they chose and whether they reached a saved step.
+
+1. **Looking at requirements.** Choose the earning card for the intended
+   service. Start setup or use the existing account link. Keep an existing
+   provider in the same country and workspace.
+2. **Left during registration.** Try **Finish setup**. Check the service
+   and individual or organization choice in the editable summary.
+   If the shortcut has expired, choose the service again. Look for a
+   saved application before creating another.
+3. **Signed in as a customer.** Exploring earnings leaves the current
+   role in place. Check the provider workspace and its approval state
+   before diagnosing missing work or fleet controls.
+4. **Submitted evidence.** Use the saved document decision below. A
+   completed checklist alone cannot authorize dispatch or publication.
+
+[Driver checklist](https://kilodrive.com/jm/manuals/transportation-provider#plan-driver-307) ·
+[Courier checklist](https://kilodrive.com/jm/manuals/transportation-provider#plan-courier-307) ·
+[Rental owner checklist](https://kilodrive.com/jm/manuals/transportation-provider#plan-owner-307)
 
 ## Start with the last saved action
 
@@ -29,7 +52,7 @@ verification codes, receipts and payment information out of support chat.
 [Fast driver setup](https://kilodrive.com/manuals/transportation-provider#express-306) ·
 [Replace one document](https://kilodrive.com/manuals/transportation-provider#correction-306)
 
-Use [the Fast Track checklist](../architecture/release-1.0.0-306.md#start-a-driver-application-with-one-photo)
+Use [the Fast Track checklist](../architecture/release-1.0.0-307.md#start-a-driver-application-with-one-photo)
 to locate the next item. A reviewer should compare only the authorized
 application and evidence for this driver. Record the decision against the
 current item. Give one concrete instruction for a replacement, such as

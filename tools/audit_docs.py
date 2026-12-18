@@ -75,7 +75,7 @@ REQUIRED_PATHS = (
     "docs/architecture/runtime-boundaries-and-certification.md",
     "docs/architecture/runtime-profiles.md",
     "docs/architecture/authoritative-foreign-exchange.md",
-    "docs/architecture/release-1.0.0-306.md",
+    "docs/architecture/release-1.0.0-307.md",
     "docs/runbooks/provider-onboarding.md",
     "docs/runbooks/customer-and-provider-workflows.md",
     "docs/architecture/tenancy-and-country-cells.md",

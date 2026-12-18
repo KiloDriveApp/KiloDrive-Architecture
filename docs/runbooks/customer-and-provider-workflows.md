@@ -1,9 +1,20 @@
 # Customer and provider workflows
 
 - **Owner:** Customer support with dispatch, safety, payments and provider operations
-- **Status:** Guidance for consumer build 306. Available actions depend on country, service and permissions.
-- **Last exercised:** [Build 306 verification](../current-baseline.md#build-306-verification) records the limited device checks. A complete exercise of these scenarios remains open.
+- **Status:** Guidance for consumer build 307. Available actions depend on country, service and permissions.
+- **Last exercised:** [Build 307 verification](../current-baseline.md#build-307-verification) records the limited device checks. A complete exercise of these scenarios remains open.
 - **Related architecture:** [Marketplace lifecycles](../architecture/marketplace-product-lifecycles.md), [financial systems](../architecture/financial-systems.md) and [safety](../architecture/rider-driver-safety.md)
+
+## Before sign-in
+
+| What the customer sees | Next action | What support should verify |
+| --- | --- | --- |
+| Trip alerts on the welcome screen | Continue to **Explore services** or sign in directly | Keep a previous opt-out intact. Ask about alerts only if delivery is the issue. |
+| No route on first open | Type both places and request a preview | Verify the selected country and route response. Denying GPS still allows manual entry. |
+| An account choice after preview | Sign in or register to continue. Use Back to edit the plan. | A preview creates no request. Look for a request reference before investigating dispatch. |
+| A blank rental search | Set pickup and return, dates, times and age at pickup. Start the search. | Check branch hours and eligibility before concluding the fleet is empty. |
+| A different price after sign-in | Read the refreshed quote. Accept the change or go back to comparison. | Confirm vehicle, dates and account. Never accept a new total on the customer's behalf. |
+| Private details gone after a restart | Reopen the service and re-enter the trip | A short-lived setup hint can survive. Addresses, renter age and the selected vehicle stay out of preferences. |
 
 ## Find the last confirmed step
 

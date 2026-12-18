@@ -16,7 +16,7 @@ rules they share. It deliberately avoids route dumps and schema listings. Those
 change faster than the ownership, consistency, privacy, and recovery decisions
 an engineer needs to understand.
 
-Use [consumer build 306](release-1.0.0-306.md#choose-a-trip-delivery-or-rental)
+Use [consumer build 307](release-1.0.0-307.md#choose-a-trip-delivery-or-rental)
 for current booking choices and the [provider runbook](../runbooks/provider-onboarding.md)
 for courier setup. Courier jobs have a
 goods-and-custody lifecycle rather than a passenger onboard state. Enrollment,

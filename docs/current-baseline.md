@@ -2,7 +2,7 @@
 
 [Documentation guide](README.md) · [API Guide](api/README.md) · [Capability status](architecture/capability-status.md)
 
-Read the [build 306 changes](architecture/release-1.0.0-306.md) for the
+Read the [build 307 changes](architecture/release-1.0.0-307.md) for the
 customer experience or use the [provider runbook](runbooks/provider-onboarding.md)
 to troubleshoot a saved application, correction or listing.
 
@@ -10,12 +10,12 @@ to troubleshoot a saved application, correction or listing.
 
 | Item | Inspected value | Meaning |
 | --- | --- | --- |
-| Review date | 2026-12-16 | Source comparison and retained release-record review |
-| Product source revision | `64184fc5cea06ed619156a811767717b2a2147a5` | Committed version/contract authorities; unrelated working-tree edits are excluded |
-| Consumer source | `1.0.0+306` | Read from the consumer pubspec; not a store-availability assertion |
+| Review date | 2026-12-18 | Source comparison and retained release-record review |
+| Product source revision | `57c53ec5d3ea20619bc58c3f84c08a8dd68f03e4` | Committed version/contract authorities; unrelated working-tree edits are excluded |
+| Consumer source | `1.0.0+307` | Read from the consumer pubspec; not a store-availability assertion |
 | System Admin source | `0.1.0+67` | Companion pubspec in the consumer checkout only |
 | Schema contract | `2026.11.19.3` | Companion server source in the consumer checkout only |
-| Private v1 OpenAPI hash | `fe0ffb66889b9760f44357c513969e3611927af6919019d0d1072c2b83fa6bf6` | Captured source file hash, not regeneration of the curated public export |
+| Private v1 OpenAPI hash | `fb209809228170357c23abd223f4e0e727cb3cf65dd1fc540bc8685e23218420` | Captured source file hash, not regeneration of the curated public export |
 | Public API coverage | 528 operations, 659 models, 5,012 properties | Historical curated export from product revision `1cd27c58f0fd9df6d974fab3718c3cb0b485f251`; it has **not** been regenerated against the current product checkout |
 
 The consumer release and the production service use separate source sets.
@@ -39,19 +39,18 @@ separates operation-specific explanations from route-derived summaries and
 lists unresolved schema and field-description gaps. Counts describe coverage,
 not quality scores or certification percentages.
 
-## Build 306 verification
+## Build 307 verification
 
-The release record dated 16 December 2026 identifies the signed Android
-package and the signed iOS upload. The iOS source differs from the reviewed
-consumer revision only in the build trigger. Store approval and actual
-availability require separate confirmation from each store.
+The December 18 checks separate phone behavior, production responses and
+store distribution. Verify the current release status in each console.
 
-| Observation | What it establishes | What requires its own check |
+| Evidence | Confirmed | Still needs separate evidence |
 | --- | --- | --- |
-| Signed Android package on a Galaxy S10e with a demo account | Entry choices, sign-in, courier route and both pins, rental list, image and map views, sign-out | Completed signup, a new approval, public dispatch, booking and payment |
-| iOS build, simulator checks, signing and upload | A build reached the distribution pipeline | Actual installation, StoreKit purchase and restore, camera, push and location on a physical iPhone |
-| Provider workflow source and focused fixtures | Expected transitions for pausing, resuming, corrections, courier readiness and private rental drafts | A complete signed-device application through approval and first job with isolated records |
-| Notification workflow | The application determines the current task when a recipient opens a reminder | Actual email or push receipt and correct navigation on the intended device |
+| Samsung Galaxy S10e, isolated build 307 | Explore, both starting points, route entry, a rental comparison, changed price, account handoff and return | Live account, delivered notification and signed production map tiles |
+| Signed consumer APK | The installed base APK matched the signed build 307 artifact on the Samsung | A Play-delivered install and a physical iPhone install |
+| Production services | A Kingston route returned 2,056 m. All six trip-specific rental reads responded with HTTP 200 and private, no-store cache controls. A vehicle returned a JMD quote. | Paid booking, live dispatch or payment |
+| Isolated API checks | 343 tests passed, including anonymous booking denial and protection against duplicate inventory claims | Real funds, provider approval and first live job |
+| Published help | Both Edition 8.0 downloads matched their release hashes. All 19 new images matched the Samsung captures. | Older signed-in examples retain their original capture provenance |
 
 Use the [provider runbook](runbooks/provider-onboarding.md#verify-and-follow-up)
 for reproducible checks. Preserve the original build and test environment

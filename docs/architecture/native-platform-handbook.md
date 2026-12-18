@@ -7,7 +7,7 @@
 
 [Generated version facts](source-versions.generated.md) identify the current
 checkout. Earlier file references retain their inspection dates. The
-[verification record](../current-baseline.md#build-306-verification) lists
+[verification record](../current-baseline.md#build-307-verification) lists
 executed checks separately from the scenario register.
 
 This is the entry point for the iOS and Android adapter handbook. A native SDK

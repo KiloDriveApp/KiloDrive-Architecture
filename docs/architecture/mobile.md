@@ -1,6 +1,6 @@
 # Mobile Architecture
 
-Use the [consumer build 306 overview](release-1.0.0-306.md) for current
+Use the [consumer build 307 overview](release-1.0.0-307.md) for current
 workflows and the [provider support runbook](../runbooks/provider-onboarding.md)
 for corrections and private listings. The [source facts](source-versions.generated.md)
 and [evidence guide](../current-baseline.md) record their scope. For the
@@ -18,7 +18,7 @@ contracts and design principles, not privileged navigation or local credentials.
 
 The public consumer Android listing is
 [KiloDrive on Google Play](https://play.google.com/store/apps/details?id=com.kilodrive.app).
-The [End User and Transportation Provider manuals](../public-product-links.md#build-306-manuals)
+The [End User and Transportation Provider manuals](../public-product-links.md#build-307-manuals)
 include illustrated workflows and downloadable PDFs. Country availability
 and current in-app terms remain decisive.
 

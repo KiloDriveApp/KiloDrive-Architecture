@@ -1,6 +1,6 @@
-# KiloDrive 1.0.0 · Build 306
+# KiloDrive 1.0.0 · Build 307
 
-Consumer app · Source reviewed 16 December 2026
+Consumer app · Source reviewed 18 December 2026
 
 A driver with only a licence photo can get started today. A courier who
 already submitted documents can go straight to the item that needs attention.
@@ -10,8 +10,40 @@ review before doing the next useful task.
 
 [Provider support runbook](../runbooks/provider-onboarding.md) ·
 [Source and verification scope](../current-baseline.md) ·
-[Illustrated guides and PDFs](../public-product-links.md#build-306-manuals) ·
-[Public release notes](https://kilodrive.com/changelog/1.0.0/build/306?surface=mobile&platform=all)
+[Illustrated guides and PDFs](../public-product-links.md#build-307-manuals) ·
+[Public release notes](https://kilodrive.com/changelog/1.0.0/build/307?surface=mobile&platform=all)
+
+## Six services from the first screen
+
+**Where to?** gives a new visitor something useful to do immediately.
+Choose **Explore services**, then a service card. Someone who needs a
+ride can enter a pickup and destination, add stops and preview the route
+before creating an account. Someone considering driving can switch to
+earning and check what to prepare before starting an application.
+
+<p align="center">
+  <img width="26%" alt="Customer services" src="../images/explore-307/04-customer.png">
+  <img width="26%" alt="Rental pickup, return and dates" src="../images/explore-307/rental_form.png">
+  <img width="26%" alt="Driver setup preview" src="../images/explore-307/plan-driver.png">
+</p>
+
+| What I want to do | What I can do first | When my account matters |
+| --- | --- | --- |
+| Hail a cab | Preview the route and adjust stops | Continue to the fare and request |
+| Send a package | Pick the parcel size and preview the journey | Continue to delivery details and confirmation |
+| Rent a vehicle | Set pickup, return, dates and age, then compare vehicles and prices | Recheck the selected vehicle and quote before booking |
+| Drive | Read the driver checklist | Save identity and vehicle evidence |
+| Deliver | Review courier requirements | Start or resume the courier application |
+| List a vehicle | Learn what the rental business needs | Open the correct workspace to prepare a listing |
+
+Trip alerts are optional. Use a typed location if GPS access is off.
+Returning members have a direct sign-in link. Backing out of sign-in
+returns to planning while the draft is still open. After a full restart,
+**Finish setup** can remember the service briefly. Enter private trip
+details again.
+
+[Help with a guest session](../runbooks/customer-and-provider-workflows.md#before-sign-in) ·
+[Help with earning setup](../runbooks/provider-onboarding.md#from-exploring-to-applying)
 
 ## Start with the right service
 

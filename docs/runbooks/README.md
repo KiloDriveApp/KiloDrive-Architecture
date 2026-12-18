@@ -6,8 +6,8 @@
 - **Exercise evidence:** Maintained by each individual runbook
 - **Related architecture:** [Architecture guide](../architecture/README.md) and [system context](../architecture/system-context.md)
 
-Start with the [build 306 workflow changes](../architecture/release-1.0.0-306.md)
-and [verification scope](../current-baseline.md#build-306-verification).
+Start with the [build 307 workflow changes](../architecture/release-1.0.0-307.md)
+and [verification scope](../current-baseline.md#build-307-verification).
 For an unfinished application, open
 [Provider onboarding and first work](provider-onboarding.md) and find the last
 saved step before requesting another upload or sending a reminder.
