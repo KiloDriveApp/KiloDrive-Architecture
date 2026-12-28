@@ -5,21 +5,38 @@ with vehicle owners. This guide follows a request from the phone to the
 service that can confirm its outcome. Use it to understand who can act,
 what gets saved and how to help someone resume interrupted work.
 
+## Build 323 · Finish setup and check what changed
+
+**All eight driver files are on record, but the app still asks you to
+finish.** Open **My Services** and check the passenger driver application.
+You may still need to request approval even if the courier service says
+**Ready to work**.
+
+[Read the changes since build 307](docs/architecture/release-1.0.1-323.md) ·
+[Edition 9.0 manuals and PDFs](docs/public-product-links.md#build-323-manuals) ·
+[Android and iOS evidence](docs/current-baseline.md#build-323-verification)
+
+| What happened? | Where to start |
+| --- | --- |
+| I left during signup | [Resume registration and check the role](docs/runbooks/customer-and-provider-workflows.md#resume-account-setup) |
+| I have all my documents but can’t drive | [Check service approval](docs/runbooks/provider-onboarding.md#files-on-record-and-service-approval) |
+| I saved a vehicle and the photos are missing | [Reopen the draft or check the original save](docs/runbooks/provider-onboarding.md#resume-a-vehicle-draft) |
+| The app says driver alerts are delayed | [Check the open request](docs/runbooks/customer-and-provider-workflows.md#ride-requests-and-matching) |
+| The rental agreement changed | [Review the latest terms](docs/runbooks/customer-and-provider-workflows.md#rental-search-and-agreement) |
+| I need the car for maintenance or personal use | [Block time on the fleet calendar](docs/runbooks/rental-booking-recovery.md#a-vehicle-is-unavailable) |
+
 ## Build 307 · Explore first
 
-**Open KiloDrive and plan a trip before you create an account.** The new
+**Open KiloDrive and plan a trip before you create an account.** The
 home screen puts six services within reach. Choose a ride, send a package
 or compare rentals. Switch to earning and see what it takes to drive,
 deliver or list a vehicle. Existing members can go straight to sign-in.
 
-<p align="center">
-  <img width="22%" alt="Welcome screen with optional trip alerts" src="docs/images/explore-307/01-tour.png">
-  <img width="22%" alt="Choose a ride, delivery or rental" src="docs/images/explore-307/04-customer.png">
-  <img width="22%" alt="Plan a ride before signing in" src="docs/images/explore-307/plan-ride.png">
-  <img width="22%" alt="Explore earning opportunities" src="docs/images/explore-307/05-provider.png">
-</p>
+| Welcome | Services | Ride preview | Earning |
+| --- | --- | --- | --- |
+| ![Welcome screen with optional trip alerts](docs/images/explore-307/01-tour.png) | ![Choose a ride, delivery or rental](docs/images/explore-307/04-customer.png) | ![Plan a ride before signing in](docs/images/explore-307/plan-ride.png) | ![Explore earning opportunities](docs/images/explore-307/05-provider.png) |
 
-*Samsung Galaxy S10e · Build 307 · Demonstration workspace*
+Samsung Galaxy S10e · Build 307 · Demonstration workspace
 
 [Plan a first ride](https://kilodrive.com/jm/manuals/end-user#plan-ride-307) ·
 [Compare vehicles](https://kilodrive.com/jm/manuals/end-user#compare-307) ·
@@ -42,6 +59,7 @@ deliver or list a vehicle. Existing members can go straight to sign-in.
 | A wallet credit, fare split or referral is missing | [Match the balance to the original action](docs/runbooks/customer-and-provider-workflows.md#payments-and-rewards) |
 | A team member cannot access the fleet | [Verify their invitation and permissions](docs/runbooks/customer-and-provider-workflows.md#team-access-and-rentals) |
 | An event reminder did not arrive | [Check saved items, reminders and delivery](docs/runbooks/customer-and-provider-workflows.md#community-and-alerts) |
+| Meta AI or another assistant cannot read a public page | [Find the official guides](docs/runbooks/customer-and-provider-workflows.md#before-sign-in) or [trace the website request](docs/runbooks/portal-website-release.md#when-an-ai-assistant-cannot-read-a-public-page) |
 
 > **Publication boundary:** credentials, signing keys, tokens, cloud account
 > identifiers, private addresses, production connection strings, customer data
@@ -398,7 +416,8 @@ versions worth remembering:
 - [API architecture](docs/architecture/api.md)
 - [Mobile architecture](docs/architecture/mobile.md)
 - [Native adapters and store billing](docs/architecture/native-adapters-and-store-billing.md)
-- [Build 307 workflow changes](docs/architecture/release-1.0.0-307.md)
+- [Build 323 workflow changes](docs/architecture/release-1.0.1-323.md)
+- [Build 307 welcome tour](docs/architecture/release-1.0.0-307.md)
 - [Portal and website](docs/architecture/portal-and-website.md)
 - [System Administration](docs/architecture/system-administration.md)
 - [System Admin mobile app](docs/architecture/system-admin-mobile-app.md)
@@ -531,8 +550,8 @@ jurisdiction-specific approval.
 ## Documentation baselines
 
 The [source comparison](docs/architecture/source-versions.generated.md) on
-**2026-12-18** used consumer revision
-`bd12b53e9fb6acb3574b2796ded86f9163fe5a23`. System Admin and the server
+**2026-12-28** used consumer revision
+`f84ca279994cbfdda0cbcbca168dfeb43f5c067b`. System Admin and the server
 have independent release schedules. Check their actual deployment records
 before choosing operational settings. The [evidence guide](docs/current-baseline.md)
 distinguishes these source files from the older
@@ -540,7 +559,7 @@ distinguishes these source files from the older
 
 | Item | Reviewed snapshot |
 | --- | --- |
-| Consumer app source, current observation | `1.0.0+307` |
+| Consumer app source, current observation | `1.0.1+323` |
 | System Admin app source, current observation | `0.1.0+67` |
 | Schema contract, current observation | `2026.11.19.3` |
 | Complete private canonical API, older export | 996 paths / 1,123 operations |

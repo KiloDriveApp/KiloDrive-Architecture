@@ -2,15 +2,20 @@
 
 - **Owner:** Platform operations and service owners
 - **Status:** Maintained index and operating standard
-- **Last reviewed:** 2026-12-16
+- **Last reviewed:** 2026-12-28
 - **Exercise evidence:** Maintained by each individual runbook
 - **Related architecture:** [Architecture guide](../architecture/README.md) and [system context](../architecture/system-context.md)
 
-Start with the [build 307 workflow changes](../architecture/release-1.0.0-307.md)
-and [verification scope](../current-baseline.md#build-307-verification).
-For an unfinished application, open
-[Provider onboarding and first work](provider-onboarding.md) and find the last
-saved step before requesting another upload or sending a reminder.
+Start with the [build 323 changes](../architecture/release-1.0.1-323.md),
+[verification scope](../current-baseline.md#build-323-verification)
+or [Edition 9.0 manuals](../public-product-links.md#build-323-manuals).
+
+- For interrupted setup, check the [reviewed account choice](customer-and-provider-workflows.md#resume-account-setup),
+  [service decision](provider-onboarding.md#files-on-record-and-service-approval)
+  or [saved vehicle](provider-onboarding.md#resume-a-vehicle-draft).
+- For delayed driver alerts, [reopen the request](customer-and-provider-workflows.md#ride-requests-and-matching).
+- For a rental, check [availability](rental-booking-recovery.md#a-vehicle-is-unavailable)
+  and the [latest agreement](rental-booking-recovery.md#the-agreement-changed-before-signing).
 
 The public runbooks in this repository explain safe decision flow. Exact
 resource names, access paths, paging contacts, approved thresholds, and
@@ -40,6 +45,7 @@ correlation reference identifies one occurrence. Keep the reference private.
 | [Provider onboarding and first work](provider-onboarding.md) | An application, correction, reminder or rental listing appears stuck | Resume the existing record and verify service readiness and visibility |
 | [API deployment](api-deployment.md) | An approved API build is being released or rolled back | Prove the intended binary and compatible schema are serving traffic |
 | [Portal and website release](portal-website-release.md) | A browser application is being released | Preserve security headers, localization, API contracts, and rollback |
+| [Public pages and AI crawlers](portal-website-release.md#when-an-ai-assistant-cannot-read-a-public-page) | Meta AI or another assistant reports a blocked link | Trace the page request and distinguish a missing page, a firewall action and an assistant error |
 | [Content Security Policy change](csp-policy-change.md) | A Portal or corporate-site resource needs a production CSP change | Stage, probe, approve, activate, or roll back a parsed policy without weakening the web boundary |
 | [Mobile release](mobile-release.md) | Android or iOS binaries are being prepared | Certify the exact signed artifacts, permissions, native dependencies, and store metadata |
 | [Two-app release and compatibility](two-app-release-and-compatibility.md) | Consumer and System Admin releases or a legacy-client policy change are being coordinated | Preserve app, API, schema, session and push compatibility while proving the exact candidates |

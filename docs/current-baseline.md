@@ -2,7 +2,7 @@
 
 [Documentation guide](README.md) · [API Guide](api/README.md) · [Capability status](architecture/capability-status.md)
 
-Read the [build 307 changes](architecture/release-1.0.0-307.md) for the
+Read the [build 323 changes](architecture/release-1.0.1-323.md) for the
 customer experience or use the [provider runbook](runbooks/provider-onboarding.md)
 to troubleshoot a saved application, correction or listing.
 
@@ -10,12 +10,12 @@ to troubleshoot a saved application, correction or listing.
 
 | Item | Inspected value | Meaning |
 | --- | --- | --- |
-| Review date | 2026-12-18 | Source comparison and retained release-record review |
-| Product source revision | `bd12b53e9fb6acb3574b2796ded86f9163fe5a23` | Committed version/contract authorities; unrelated working-tree edits are excluded |
-| Consumer source | `1.0.0+307` | Read from the consumer pubspec; not a store-availability assertion |
+| Review date | 2026-12-28 | Source comparison and retained release-record review |
+| Product source revision | `f84ca279994cbfdda0cbcbca168dfeb43f5c067b` | Source for the iOS retry. The Android revision is recorded below. |
+| Consumer source | `1.0.1+323` | Version and build from the consumer pubspec |
 | System Admin source | `0.1.0+67` | Companion pubspec in the consumer checkout only |
 | Schema contract | `2026.11.19.3` | Companion server source in the consumer checkout only |
-| Private v1 OpenAPI hash | `fb209809228170357c23abd223f4e0e727cb3cf65dd1fc540bc8685e23218420` | Captured source file hash, not regeneration of the curated public export |
+| Private v1 OpenAPI hash | `228f08a49d58274a7dc7c88ab4f5ebd15264729e6d69793fc8b7a0780bb36846` | Contract file in the reviewed consumer checkout |
 | Public API coverage | 528 operations, 659 models, 5,012 properties | Historical curated export from product revision `1cd27c58f0fd9df6d974fab3718c3cb0b485f251`; it has **not** been regenerated against the current product checkout |
 
 The consumer release and the production service use separate source sets.
@@ -38,6 +38,25 @@ for the current product source. The [reference coverage report](api/reference/co
 separates operation-specific explanations from route-derived summaries and
 lists unresolved schema and field-description gaps. Counts describe coverage,
 not quality scores or certification percentages.
+
+## Build 323 verification
+
+These observations come from the 28 December 2026 release record. The
+[Android build](https://github.com/KiloDriveApp/KiloDrive/tree/c12e53a06a767b5b0e68b038a63e1728d86144fb/src/client/mobile)
+and [iOS retry](https://github.com/KiloDriveApp/KiloDrive/tree/f84ca279994cbfdda0cbcbca168dfeb43f5c067b/src/client/mobile)
+share a version number. The iOS retry also localized rental body types
+and changed how the vehicle editor reads the existing country setting.
+
+| Evidence | Confirmed on 28 December | Limits |
+| --- | --- | --- |
+| Android phone | On a Samsung Galaxy S10e, **My Services** showed all eight driver files on record and prompted the applicant to finish. Courier status was **Ready to work**. | The provider stayed off duty. No live offer, trip, delivery or booking was exercised. |
+| Google Play | The production check showed 323 as the active release across seven countries or regions, replacing 319. | Check the current console and the user's installed build for availability today. |
+| iOS packaging | The retry passed 845 Flutter checks and the native simulator tests. Signing, archive verification and upload completed. | A simulator run does not establish physical iPhone behavior or language approval. |
+| Apple distribution | TestFlight reported a valid internal beta. The App Store submission was **Waiting for Review** at the recorded check. | Release was set to manual after approval. Public availability requires separate confirmation. |
+
+Keep [earlier verification](#build-307-verification) with its original
+artifacts. The [provider checks](runbooks/provider-onboarding.md#verify-and-follow-up)
+describe additional scenarios to exercise on isolated records.
 
 ## Build 307 verification
 

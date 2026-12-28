@@ -2,19 +2,21 @@
 
 - **Owner:** Mobile release engineering with Android, iOS, security, and product reviewers
 - **Status:** Operational store-release procedure
-- **Last exercised:** Not yet recorded in this public repository
+- **Last exercised:** [Build 323 checks](../current-baseline.md#build-323-verification) cover an Android device, store records and iOS packaging. Full device verification remains open.
 - **Related architecture:** [Mobile architecture](../architecture/mobile.md), [API architecture](../architecture/api.md), and [application security](../security/application-security.md)
 - **Verification policy:** [Testing and verification](../quality/testing-and-verification.md)
 
 ## Purpose and scope
 
-For consumer build 307, start with [what changed](../architecture/release-1.0.0-307.md)
-and the [verification record](../current-baseline.md#build-307-verification).
+For consumer build 323, start with [what changed](../architecture/release-1.0.1-323.md)
+and the [verification record](../current-baseline.md#build-323-verification).
 Include the [onboarding recovery checks](provider-onboarding.md#verify-and-follow-up)
 before expanding a provider rollout.
 
 Use this runbook to produce, inspect, test, and hand off KiloDrive Android and iOS
-store artifacts from one reviewed source commit. It covers versioning, Flutter
+store artifacts. Record the reviewed commit for each artifact. If a platform
+needs a retry, keep the original build record and attach the new checks to
+the replacement artifact. This procedure covers versioning, Flutter
 quality gates, native dependency/permission inspection, signed-binary checks,
 device behavior, store metadata, rollout, and rollback.
 

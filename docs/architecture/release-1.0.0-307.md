@@ -21,11 +21,9 @@ ride can enter a pickup and destination, add stops and preview the route
 before creating an account. Someone considering driving can switch to
 earning and check what to prepare before starting an application.
 
-<p align="center">
-  <img width="26%" alt="Customer services" src="../images/explore-307/04-customer.png">
-  <img width="26%" alt="Rental pickup, return and dates" src="../images/explore-307/rental_form.png">
-  <img width="26%" alt="Driver setup preview" src="../images/explore-307/plan-driver.png">
-</p>
+| Customer services | Rental dates | Driver setup |
+| --- | --- | --- |
+| ![Customer services](../images/explore-307/04-customer.png) | ![Rental pickup, return and dates](../images/explore-307/rental_form.png) | ![Driver setup preview](../images/explore-307/plan-driver.png) |
 
 | What I want to do | What I can do first | When my account matters |
 | --- | --- | --- |

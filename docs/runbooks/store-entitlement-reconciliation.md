@@ -5,7 +5,7 @@
 - **Last verified:** 2026-10-05 source review
 - **Environment:** Local modified product checkout; no new signed-store purchase or notification exercise
 - **Evidence:** [Current source baseline](../current-baseline.md) and [native certification matrix](../quality/native-platform-certification-matrix.md)
-- **Last exercised:** No complete signed-device exercise recorded for build 307
+- **Last exercised:** The [build 323 release checks](../current-baseline.md#build-323-verification) do not cover a full signed-device purchase or renewal.
 - **Related architecture:** [Financial systems](../architecture/financial-systems.md) and [Native adapters and store billing](../architecture/native-adapters-and-store-billing.md)
 
 ## Trigger

@@ -26,10 +26,10 @@ source snapshot and the distinction between implementation and certification.
 The [documentation correction record](quality/documentation-audit-2026-10-03.md)
 also records omissions, fixes and the remaining review queue.
 
-Start with the [consumer build 307 overview](architecture/release-1.0.0-307.md).
+Start with the [consumer build 323 overview](architecture/release-1.0.1-323.md).
 For help, choose [provider setup](runbooks/provider-onboarding.md),
 [customer and provider workflows](runbooks/customer-and-provider-workflows.md)
-or [illustrated manuals and PDFs](public-product-links.md#build-307-manuals).
+or [illustrated manuals and PDFs](public-product-links.md#build-323-manuals).
 The [generated source facts](architecture/source-versions.generated.md)
 identify the inspected files. The [native platform handbook](architecture/native-platform-handbook.md)
 explains which claims need separate device checks.

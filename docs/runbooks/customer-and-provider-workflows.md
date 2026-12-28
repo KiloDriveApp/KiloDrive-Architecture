@@ -1,11 +1,20 @@
 # Customer and provider workflows
 
 - **Owner:** Customer support with dispatch, safety, payments and provider operations
-- **Status:** Guidance for consumer build 307. Available actions depend on country, service and permissions.
-- **Last exercised:** [Build 307 verification](../current-baseline.md#build-307-verification) records the limited device checks. A complete exercise of these scenarios remains open.
+- **Status:** Guidance for consumer build 323. Available actions depend on country, service and permissions.
+- **Last exercised:** [Build 323 evidence](../current-baseline.md#build-323-verification) covers a limited provider check. The other workflows below are based on the reviewed source.
 - **Related architecture:** [Marketplace lifecycles](../architecture/marketplace-product-lifecycles.md), [financial systems](../architecture/financial-systems.md) and [safety](../architecture/rider-driver-safety.md)
 
 ## Before sign-in
+
+If Meta AI or another assistant cannot open a page, start with the
+[End User Manual](https://kilodrive.com/manuals/end-user) or the
+[Transportation Provider Operations Manual](https://kilodrive.com/manuals/transportation-provider).
+Check the country before following the advice. For example, Jamaica has
+separate [rider](https://kilodrive.com/jm/riders) and [driver](https://kilodrive.com/jm/drivers)
+pages. Use in-app support for a specific trip or account. Keep verification
+codes, private links and identity documents out of AI chats. If a public
+page still fails, support can [trace the request](portal-website-release.md#when-an-ai-assistant-cannot-read-a-public-page).
 
 | What the customer sees | Next action | What support should verify |
 | --- | --- | --- |
@@ -14,7 +23,26 @@
 | An account choice after preview | Sign in or register to continue. Use Back to edit the plan. | A preview creates no request. Look for a request reference before investigating dispatch. |
 | A blank rental search | Set pickup and return, dates, times and age at pickup. Start the search. | Check branch hours and eligibility before concluding the fleet is empty. |
 | A different price after sign-in | Read the refreshed quote. Accept the change or go back to comparison. | Confirm vehicle, dates and account. Never accept a new total on the customer's behalf. |
-| Private details gone after a restart | Reopen the service and re-enter the trip | A short-lived setup hint can survive. Addresses, renter age and the selected vehicle stay out of preferences. |
+| A guest preview disappeared after a restart | Reopen the service and re-enter the trip | A saved registration can reopen account setup. Check separately whether the customer ever sent a request. |
+
+## Resume account setup
+
+1. Choose **Finish setup** on the same device if available. At **Review
+   your account setup**, check the country, service, role and account type.
+   Edit any wrong choice before creating the account. An earlier visit to
+   a provider card may explain why someone expected a different workspace.
+2. Read the terms for the selected service. Leave optional profile details
+   for later where offered. Keep choices about alerts and **App usage
+   analytics (optional)** independent of service consent. If permission
+   was declined, revisit it only for the task that needs it, such as
+   taking a document photo.
+3. If account creation timed out, try signing in with the same details.
+   Check the existing account before registering again. For a delayed code,
+   check the destination and the retry time for that email or phone number.
+   Let the account holder enter the code privately.
+
+[Resume registration](https://kilodrive.com/jm/manuals/end-user#resume-signup-323) ·
+[Finish provider setup](provider-onboarding.md#from-exploring-to-applying)
 
 ## Find the last confirmed step
 
@@ -25,10 +53,13 @@ request before creating another one.
 
 | What someone sees | Where to start |
 | --- | --- |
+| “I left while signing up” | [Resume account setup](#resume-account-setup) |
+| “I have every file but can’t drive” | [Files and approval](provider-onboarding.md#files-on-record-and-service-approval) |
 | “I have no offers” | [Rider search and driver readiness](#ride-requests-and-matching) |
 | “The pickup changed” or “I shared the wrong link” | [Meeting point and safety](#pickup-and-trip-safety) |
 | “The parcel changed hands” | [Delivery proof and expenses](#courier-jobs-and-handoffs) |
 | “My teammate can’t see the car” | [Invitation, permissions and fleet](#team-access-and-rentals) |
+| “The agency changed the agreement” | [Review the new terms](#rental-search-and-agreement) |
 | “I paid” or “My points are missing” | [Balances, fares and rewards](#payments-and-rewards) |
 | “The plan or payout looks wrong” | [Store and payout status](#membership-and-payouts) |
 | “I saved an event but got no reminder” | [Saved items and notification choices](#community-and-alerts) |
@@ -45,16 +76,17 @@ payer before sending. If a place search fails, verify the map pin and
 address manually where available. A fare estimate or map marker cannot
 guarantee a driver.
 
-1. If the connection drops, reopen the same request and check its status.
-   A driver may already have accepted. If assigned, open the active trip.
-2. While searching, check each offer's fare and pickup estimate. Use an
-   extension only when the current search offers it and the rider wants
-   to keep waiting. Avoid sending a second request in parallel.
-3. When the search has ended without a match, review pickup and time
-   before trying again. Use general help if there is no trip record.
-4. To repeat an eligible trip, open its history or receipt and choose
-   the same journey or a return. Check stop order, time, traveller, payer
-   and the new fare. The earlier agreement ended with the original trip.
+| Message or state | What the rider can do |
+| --- | --- |
+| Driver alerts are delayed | Check the same request again. If the rider chooses to cancel, wait for confirmation before starting another search. Inviting someone is optional. |
+| No driver is viewing the request | This describes the current moment. Keep waiting or cancel to change the pickup time. |
+| No offer yet, request still open | Compare incoming fares and pickup estimates. Extend only if the app offers it and the rider wants to wait. |
+| Connection lost or cancellation uncertain | Reopen the request. If a driver accepted, open the active trip and check the assignment. |
+| Search ended without a match | Review the route and pickup time and get a fresh fare before trying again. Use general help if there is no trip record. |
+
+To repeat an eligible trip, open its history or receipt and choose the
+same journey or a return. Check stop order, time, traveller, payer and
+the new fare. The earlier agreement ended with the original trip.
 
 **Driver.** While parked, confirm the correct service and vehicle, online
 status, location permission and connection. Open the bidding hall and
@@ -63,8 +95,9 @@ are missing, follow [notification checks](#community-and-alerts). If no
 eligible work appears, check [dispatch](dispatching.md) before requesting
 more documents. A quiet shift alone does not establish a service fault.
 
-[Set the pickup](https://kilodrive.com/manuals/rider#ride-306) ·
-[Compare offers](https://kilodrive.com/manuals/rider#ride-offers) ·
+[Delayed matching](https://kilodrive.com/jm/manuals/end-user#ride-matching-323) ·
+[Set the pickup](https://kilodrive.com/manuals/end-user#ride-306) ·
+[Compare offers](https://kilodrive.com/manuals/end-user#ride-offers) ·
 [Driver offer checks](https://kilodrive.com/manuals/transportation-provider#offers)
 
 ## Pickup and trip safety
@@ -86,14 +119,15 @@ more documents. A quiet shift alone does not establish a service fault.
   [location and sharing recovery](active-trip-location-and-privacy.md)
   separate from a [fare dispute](support-dispute-cases.md).
 
-[Safety and live sharing](https://kilodrive.com/manuals/rider#safety-advanced) ·
+[Safety and live sharing](https://kilodrive.com/manuals/end-user#safety-advanced) ·
 [Driver pickup recovery](active-navigation.md)
 
 ## Courier jobs and handoffs
 
 **Sender.** Check both pins and choose the right work, such as sending
 a parcel, collecting an item or buying goods. After switching job type,
-review the purchase limit, payment, handling and protection choices again.
+get a fresh quote. Review the purchase limit, payment, handling and
+protection choices again.
 If the waiting screen closes, use **Check offers** on the existing job.
 
 **Courier.** Open the current stop and check the intended recipient. Follow
@@ -106,7 +140,7 @@ holds the item before requesting proof again. Confirm shopping expenses
 against the receipt and agreed limit separately. A delivery confirmation
 alone cannot settle an expense dispute.
 
-[Customer recovery](https://kilodrive.com/manuals/rider#courier-recovery-current) ·
+[Customer recovery](https://kilodrive.com/manuals/end-user#courier-recovery-current) ·
 [Courier handoff](https://kilodrive.com/manuals/transportation-provider#courier-handoff) ·
 [Custody investigation](courier-chain-of-custody.md)
 
@@ -127,15 +161,33 @@ alone cannot settle an expense dispute.
    with pickup branch, local opening hours, dates, availability and renter
    eligibility. A private vehicle record can exist during business review.
 
-**Renter.** Keep the same dates and location when comparing **List View**,
-**Image View** and **Map View**. Clear vehicle filters first. Check pickup
-and return times against the selected branch. Review deposit, mileage,
-fuel, cancellation terms and payment deadline before reserving. Reopen
-the original booking after a timeout. Check return evidence and deposit
-status separately after handback.
-
+[Staff workspace](https://kilodrive.com/jm/manuals/transportation-provider#rental-staff-323) ·
 [Team invitations](https://kilodrive.com/manuals/transportation-provider#rental-unified-rental-team) ·
-[Compare rentals](https://kilodrive.com/manuals/rider#rental-search) ·
+[Fleet calendar](rental-booking-recovery.md#a-vehicle-is-unavailable)
+
+## Rental search and agreement
+
+1. **Find vehicles.** Check the suggested three-day period. Change pickup
+   and return dates and times to match the trip. Verify the branch, its
+   hours and the driver's age at pickup. Search by area or provider.
+2. **Compare results.** Keep the same dates and location across **List
+   View**, **Image View** and **Map View**. Clear filters and open a vehicle
+   card if a map pin is hard to select. Confirm the branch and any delivery
+   or collection charges in a fresh quote.
+3. **Check eligibility.** A rider who could skip identity verification for
+   a ride may need it for a rental. Check identity and driving eligibility
+   separately. Where a licence is required, verify it covers the return date.
+4. **Read the agreement.** Check totals, deposit, mileage, fuel, cancellation
+   terms and deadlines. If terms change, reopen the revised agreement and
+   read it before signing. If the app cannot verify it, ask the agency to
+   issue a current agreement.
+5. **Check the outcome.** After a timeout, reopen the original booking.
+   Check the signature, payment and booking status separately before trying
+   again. Confirm physical handover and later check return evidence and the
+   deposit outcome.
+
+[Search and filters](https://kilodrive.com/jm/manuals/end-user#rental-results-323) ·
+[Agreement changes](https://kilodrive.com/jm/manuals/end-user#rental-agreement-323) ·
 [Booking recovery](rental-booking-recovery.md)
 
 ## Payments and rewards
@@ -161,15 +213,16 @@ payment and [wallet reconciliation](wallet-reconciliation.md) when a
 completed payment and the ledger disagree. Do not promise a refund or
 manually credit a balance based on a screenshot.
 
-[Add money](https://kilodrive.com/manuals/rider#wallet-topup) ·
-[Split a fare](https://kilodrive.com/manuals/rider#repeat-and-split) ·
-[Rewards and referrals](https://kilodrive.com/manuals/rider#rewards-referrals)
+[Add money](https://kilodrive.com/manuals/end-user#wallet-topup) ·
+[Split a fare](https://kilodrive.com/manuals/end-user#repeat-and-split) ·
+[Rewards and referrals](https://kilodrive.com/manuals/end-user#rewards-referrals)
 
 ## Membership and payouts
 
 **Plan change.** Open **Money → Billing & Financial → Membership Plan**.
-Check the beneficiary, platform, plan, period and localized price. If a
-purchase was already confirmed, check its status before buying again.
+Check the beneficiary, platform, plan, period and localized price.
+Review the selected plan's terms and renewal choice before accepting.
+If a purchase was already confirmed, check its status before buying again.
 Use **Manage → Restore purchases** with the original store account and
 the intended KiloDrive account. An ownership warning on a shared phone
 requires an account check. Never move a purchase to another person.
@@ -202,7 +255,7 @@ device's notification permission. Keep opt-outs intact. For an authorized
 test, verify actual arrival and that the link opens the intended item.
 Provider acceptance alone cannot establish delivery.
 
-[Events and notices](https://kilodrive.com/manuals/rider#community-306) ·
+[Events and notices](https://kilodrive.com/manuals/end-user#community-306) ·
 [Notification checks](notification-canaries.md)
 
 ## Support and account recovery
@@ -228,6 +281,6 @@ access, pause the affected rollout, preserve the original records and
 escalate to the service owner. Follow the approved rollback procedure.
 Never reverse a completed payment or reassign a trip as a diagnostic step.
 
-[Read an uncertain outcome](https://kilodrive.com/manuals/rider#outcome-recovery) ·
-[Choose a support channel](https://kilodrive.com/manuals/rider#support-options) ·
-[Export or delete an account](https://kilodrive.com/manuals/rider#account-close)
+[Read an uncertain outcome](https://kilodrive.com/manuals/end-user#outcome-recovery) ·
+[Choose a support channel](https://kilodrive.com/manuals/end-user#support-options) ·
+[Export or delete an account](https://kilodrive.com/manuals/end-user#account-close)

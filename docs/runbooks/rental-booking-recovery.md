@@ -53,6 +53,37 @@ sufficient proof.
 
 ## Diagnose by symptom
 
+### A vehicle is unavailable
+
+1. Check the organization, branch, vehicle and the staff member's current
+   permissions. A person with booking access may need a fleet manager to
+   change availability. Read dates and times in the branch's time zone.
+2. Open the vehicle calendar. A red day can include a booking or a blocked
+   period. Check the exact interval under **Blocked periods**. Check
+   branch hours and [listing visibility](provider-onboarding.md#rental-vehicle-saved-but-missing-from-search)
+   separately.
+3. To reserve time for the owner, choose **Block availability**, select
+   maintenance or **Personal use**, set **From** and **Until**, then
+   **Save block**. If a booking or another block overlaps, choose a
+   different interval. Keep existing reservations intact.
+4. If a change timed out, check its status before editing again. Reopen
+   the same month and confirm the saved interval. To remove a block, use
+   **Unblock availability** on that entry and confirm. Get a fresh quote
+   for the original dates to check whether the vehicle now qualifies.
+
+[Fleet calendar guide](https://kilodrive.com/jm/manuals/transportation-provider#fleet-availability-323) ·
+[Staff access](https://kilodrive.com/jm/manuals/transportation-provider#rental-staff-323)
+
+### The agreement changed before signing
+
+Reopen the original booking. Check the latest agreement and any amendment
+with the renter. Allow the renter to read the revised terms and decide
+whether to sign. If the version cannot be verified, ask the agency to
+issue a current agreement. Check signature status before repeating any
+interrupted action. Verify payment and handover separately.
+
+[Renter checks](customer-and-provider-workflows.md#rental-search-and-agreement)
+
 ### Two bookings claim one interval
 
 - Compare persisted intervals, statuses, versions, unique allocation evidence,

@@ -1,6 +1,6 @@
 # Service Provider accounts, workspaces and memberships
 
-[Consumer build 307](release-1.0.0-307.md) ·
+[Consumer build 323](release-1.0.1-323.md) ·
 [Provider support runbook](../runbooks/provider-onboarding.md) ·
 [Evidence and limitations](../current-baseline.md)
 

@@ -194,6 +194,56 @@ inspect rendered—not source-only—SEO output:
 These controls improve discoverability; they do not justify analytics pixels,
 cross-site tracking, unreviewed scripts, or a CSP exception.
 
+### When an AI assistant cannot read a public page
+
+First open the reported public page in a signed-out browser. Check the
+country, language and actual page text. The homepage can redirect according
+to the visitor's location. For Jamaica, try the direct [rider](https://kilodrive.com/jm/riders)
+or [driver](https://kilodrive.com/jm/drivers) page. For other markets, use
+the published country links in the [sitemap](https://kilodrive.com/sitemap.xml).
+
+1. Record the public host and path, tool, time with time zone and exact
+   error. Keep request identifiers in the restricted incident record. Omit
+   query strings, private links, customer data and chat transcripts.
+2. Identify the operation. [Meta's crawler guide](https://developers.facebook.com/documentation/sharing/webmasters/web-crawlers)
+   distinguishes `meta-webindexer` for AI search, `meta-externalfetcher` for
+   a requested link, `meta-externalagent` for indexing and training, and
+   `facebookexternalhit` for link previews. A successful indexer visit
+   leaves the outcome of a specific user request open.
+3. Compare `GET` and `HEAD` on the affected URL, [robots.txt](https://kilodrive.com/robots.txt),
+   [llms.txt](https://kilodrive.com/llms.txt), the [architecture index](https://kilodrive.com/.well-known/kilodrive-architecture.json)
+   and the sitemap. Follow each
+   redirect. Expect a healthy discovery document to return 200 on both
+   methods, plain text for the two text files, JSON for the architecture
+   index and XML for the sitemap. Inspect
+   the `GET` body for the intended links. `HEAD` should have no body.
+   If only `HEAD` returns 404 or 405, check method routing and the deployed version.
+   An assistant may never request these files, so verify the page separately.
+4. In [Cloudflare Security Analytics](https://developers.cloudflare.com/security/analytics/),
+   filter Traffic by time, host and path. Compare the method, edge status,
+   origin status when present, cache result and mitigation. Match any block
+   or challenge to a security event. Check the crawler identity against
+   provider network or verified bot evidence. A test with the same user
+   agent can reproduce a response but anyone can supply that header.
+
+| What the request shows | Next step |
+| --- | --- |
+| 200 with the expected public content and no mitigation | Confirm which crawler fetched it. An assistant can still omit or misread the page. Offer the direct guide and check the answer separately. |
+| Redirect to the wrong market or a loop | Compare the explicit country link with the homepage redirect and canonical URL. |
+| 403 with [Cloudflare error 1010](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/) | Cloudflare rejected the client's browser signature. Check which client made the request and review Browser Integrity Check. A script can receive this error while a verified crawler succeeds. |
+| 403 or challenge at the edge | Review the matching rule, crawler policy and category in [AI Crawl Control](https://developers.cloudflare.com/ai-crawl-control/features/manage-ai-crawlers/). Preserve protections on private routes. |
+| Origin error, missing page or 429 | Check publication, routing and service health. Respect any retry interval. A missing or unpublished path can be intentional. |
+| No matching request | Recheck time zones, alternate hosts and sampling. Record the fetch as unconfirmed. |
+
+The [crawler metrics](https://developers.cloudflare.com/ai-crawl-control/features/analyze-ai-traffic/)
+combine many paths and status codes. An unsuccessful request count alone
+cannot identify a firewall block. Keep normal protections in place and never
+grant access on a user agent string alone. If a public route needs a fix,
+change only the affected route or policy, then repeat the checks above and
+verify that private pages still require authorization. Roll back the change
+if it widens access or breaks a working page. Record the page result and
+the assistant's result separately, along with any follow-up owner.
+
 ### Country entry, pricing, and changelog publication
 
 Check the country-neutral homepage from at least two known visitor countries.
@@ -314,6 +364,7 @@ compatibility for the currently serving web clients.
 
 | Symptom | Likely cause | Safe action |
 | --- | --- | --- |
+| An AI assistant reports a public page is blocked | Country redirect, missing resource, edge policy or assistant error | [Trace the actual page request](#when-an-ai-assistant-cannot-read-a-public-page) |
 | Portal page is blank | API auth/contract error, optional tab failure, JS/CSP exception | inspect correlation/console; keep successful core data visible |
 | Inline style blocked | third-party helper or component mutation under strict CSP | refactor/self-host/nonce narrowly; do not add global `unsafe-inline` |
 | Entity detail returns empty | route ID, role/country context, DTO mismatch, tab loader collapse | verify API response and independent tab states |
@@ -408,6 +459,6 @@ materials keep their respective owners and licence terms.
 
 The canonical public entry points are [manuals](https://kilodrive.com/manuals),
 [End User Manual](https://kilodrive.com/manuals/end-user),
-[Transportation Provider Operations Manual](https://kilodrive.com/manuals/driver),
+[Transportation Provider Operations Manual](https://kilodrive.com/manuals/transportation-provider),
 and [release notes](https://kilodrive.com/changelog). Build numbers and schema
 versions must come from current source metadata, not a copied deployment log.
