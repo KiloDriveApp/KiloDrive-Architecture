@@ -8,7 +8,7 @@
 
 Start with the [build 323 changes](../architecture/release-1.0.1-323.md),
 [verification scope](../current-baseline.md#build-323-verification)
-or [Edition 9.0 manuals](../public-product-links.md#build-323-manuals).
+or [Edition 9.1 manuals](../public-product-links.md#build-323-manuals).
 
 - For interrupted setup, check the [reviewed account choice](customer-and-provider-workflows.md#resume-account-setup),
   [service decision](provider-onboarding.md#files-on-record-and-service-approval)

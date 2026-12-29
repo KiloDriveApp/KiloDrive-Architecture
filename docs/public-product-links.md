@@ -6,10 +6,15 @@ the Transportation Provider manual.
 
 ## Build 323 manuals
 
-Use **Edition 9.0** for the workflows below. Check the edition on an
+Use **Edition 9.1** for the workflows below. Check the edition on an
 offline copy before following a saved page number. These links open the
 Jamaica guides. Choose your country in the [manual library](https://kilodrive.com/manuals)
 for local information.
+
+If Meta AI or another assistant suggests a link, see page 4 of the
+[End User manual](https://kilodrive.com/jm/manuals/end-user#introduction)
+or the [Transportation Provider manual](https://kilodrive.com/jm/manuals/transportation-provider#introduction)
+for how to check the public page and what to keep private.
 
 | Task | End User | Transportation Provider |
 | --- | --- | --- |

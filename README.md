@@ -13,7 +13,7 @@ You may still need to request approval even if the courier service says
 **Ready to work**.
 
 [Read the changes since build 307](docs/architecture/release-1.0.1-323.md) ·
-[Edition 9.0 manuals and PDFs](docs/public-product-links.md#build-323-manuals) ·
+[Edition 9.1 manuals and PDFs](docs/public-product-links.md#build-323-manuals) ·
 [Android and iOS evidence](docs/current-baseline.md#build-323-verification)
 
 | What happened? | Where to start |
